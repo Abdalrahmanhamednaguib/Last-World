@@ -16,7 +16,7 @@ function clearTimers(){timers.forEach(clearInterval);timers=[]}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 function endDot(t){return String(t).replace(/,$/,".")}
 function colorOf(n){var h=0;for(var i=0;i<n.length;i++)h=(h*31+n.charCodeAt(i))>>>0;return COLORS[h%COLORS.length]}
-function load(ids){return Promise.all(ids.map(function(id){return cache[id]?cache[id]:fetch("data/ch"+id+".json").then(function(r){if(!r.ok)throw new Error("x");return r.json()}).then(function(d){cache[id]=d;return d})}))}
+function load(ids){return Promise.all(ids.map(function(id){return cache[id]?cache[id]:getJson("ch"+id+".json").then(function(d){cache[id]=d;return d})}))}
 
 function drawChips(){
   var box=$("#chips");box.innerHTML="";
@@ -84,9 +84,9 @@ function viewExplain(v,list){
 
 /* ---------- bank ---------- */
 var QAC={};
-function getJson(u){return fetch(u).then(function(r){if(!r.ok)throw new Error("x");return r.json()})}
+function getJson(n){function t(u){return fetch(u).then(function(r){if(!r.ok)throw new Error("x");return r.json()})}return t("data/"+n).catch(function(){return t(n)})}
 function loadQa(ids){return Promise.all(ids.map(function(id){if(QAC[id])return QAC[id];
-  return getJson("data/qa"+id+".json").then(function(d){return getJson("data/qx"+id+".json").then(function(x){return x},function(){return null}).then(function(x){
+  return getJson("qa"+id+".json").then(function(d){return getJson("qx"+id+".json").then(function(x){return x},function(){return null}).then(function(x){
     if(x){x.lv.forEach(function(L){var m=d.lv.filter(function(y){return y.n===L.n})[0];if(m)m.items=m.items.concat(L.items);else d.lv.push(L)});d.jre=d.jre.concat(x.jre||[]);d.sum=x.sum||[];d.sumjre=x.sumjre||[]}
     QAC[id]=d;return d})})}))}
 function qaBlock(it,n){return mk("div","qa","<div class='en qq'>"+n+". "+esc(it.q)+"</div><div class='ar'>"+esc(it.qa)+"</div><details><summary>الإجابة</summary><div class='ans'><div class='en'>"+esc(it.a)+"</div><div class='ar'>"+esc(it.aa)+"</div></div></details>")}
