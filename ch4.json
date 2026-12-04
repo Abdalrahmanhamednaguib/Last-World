@@ -1,0 +1,58 @@
+{
+"id":4,"title":"Into the Unknown","pages":"23–29",
+"scenes":[
+{"narr":"On the Amazon, the steam launch Esmeralda carries the expedition upriver. Later, at a small riverside village."},
+{"who":"Challenger","line":"From here we use canoes. Soon there will be rapids. A steam launch cannot continue."},
+{"narr":"On foot, Challenger and Summerlee argue constantly."},
+{"who":"Challenger","line":"We should follow the compass."},
+{"who":"Summerlee","line":"We should follow the men who have actually walked through this country."},
+{"who":"Lord John","line":"Save your energy, gentlemen. You may need it for something with bigger teeth."},
+{"narr":"On the ninth day, a huge grey shape rises from the plain."},
+{"who":"Challenger","line":"A pterodactyl!"},
+{"who":"Summerlee","line":"A large bird."},
+{"who":"Lord John","line":"I cannot tell you what it was, but I can tell you I have never seen a bird shaped like that."},
+{"who":"Summerlee","line":"The cliffs exist. That proves the cliffs exist. Nothing more."},
+{"who":"Lord John","line":"If we cut it down in the right direction, it could fall across the gap."},
+{"narr":"The four cross the tree bridge onto the plateau. Then they hear a terrible cracking sound."},
+{"who":"Gomez","line":"You are trapped now!"},
+{"who":"Lord John","line":"Why?"},
+{"who":"Gomez","line":"Think of Pedro Lopez. He was my brother. You killed him. I have waited years for this."},
+{"who":"Zambo","line":"Tell me what to do!"}
+],
+"timeline":[
+{"t":"The river","e":"The Esmeralda carries them up the Amazon. Challenger makes them promise not to publish enough information for strangers to find the plateau."},
+{"t":"Canoes","e":"At a riverside village Challenger orders the Esmeralda back to Manaos. Two guides who went with him before are clearly frightened."},
+{"t":"On foot","e":"The water becomes too shallow. The land rises through palms, rocky slopes, bamboo, and tree-ferns."},
+{"t":"Ninth day","e":"A huge grey shape flies low across the tree-ferns. Challenger says pterodactyl, Summerlee says a large bird."},
+{"t":"The cliffs","e":"The red wall matches Maple White's drawing. The old cave is blocked and no way up is found."},
+{"t":"The tree bridge","e":"They climb the rock tower and cut the tree so that it falls across the chasm. All four cross."},
+{"t":"Betrayal","e":"Gomez pushes the tree down and reveals Pedro Lopez was his brother. Zambo stays loyal."}
+],
+"highlights":[
+{"q":"careless visitors could destroy a place that science had barely discovered.","why":"Why Challenger keeps the route secret."},
+{"q":"The cliffs exist. That proves the cliffs exist. Nothing more.","why":"Summerlee's skepticism."},
+{"q":"So the past had followed us into the unknown.","why":"Lord John's past action against Pedro Lopez comes back."},
+{"q":"We had reached the lost world. And now we could not leave it.","why":"Ends the chapter on being trapped."}
+],
+"mcq":[
+{"q":"Why do the explorers leave the Esmeralda?","o":["It breaks down","There will be rapids and a steam launch cannot continue","Challenger dislikes it","They run out of coal"],"a":1,"why":"Challenger says they will use canoes."},
+{"q":"How do the explorers reach the plateau?","o":["They climb the main wall","They use a balloon","They cut down the tree on the rock tower so it falls across the gap","They use the cave"],"a":2,"why":"Lord John suggests cutting the tree in the right direction."},
+{"q":"Who destroys the bridge?","o":["Zambo","Manuel","Gomez","Summerlee"],"a":2,"why":"Gomez pushes the tree from the tower after the four have crossed."},
+{"q":"Why does Gomez do it?","o":["He wants their food","Lord John killed his brother Pedro Lopez","Challenger insulted him","He is afraid of the plateau"],"a":1,"why":"He says he has waited years for this."},
+{"q":"How does Zambo help after the betrayal?","o":["He joins Gomez","He escapes alone","He stays loyal and pulls food and ammunition across the gap with a thin rope","He climbs onto the plateau"],"a":2,"why":"He promises to stay below and help in any way he can."},
+{"q":"What does Summerlee say when he first sees the cliffs?","o":["The cliffs exist and that proves nothing more","The animals are real","They are not red","He wants to go home"],"a":0,"why":"He says the cliffs prove only that the cliffs exist."}
+],
+"essay":[
+{"q":"How are Zambo and Gomez presented as contrasting examples of loyalty and betrayal?","steps":[
+{"k":"idea","h":"Name the contrast","p":["Zambo is loyal; Gomez is a traitor."]},
+{"k":"reason","h":"Their reasons","p":["Gomez acts out of hatred for Lord John because of his brother Pedro Lopez.","Zambo acts out of loyalty and a promise."]},
+{"k":"evidence","h":"Their actions","p":["Gomez destroys the bridge and shouts that the explorers are trapped.","Zambo says Tell me what to do and helps pull food and ammunition across."]},
+{"k":"conclude","h":"Close","p":["One man traps them; the other becomes their lifeline."]}],
+"ans":"Gomez and Zambo are presented as opposites. Gomez is driven by hatred because Lord John killed his brother Pedro Lopez, so he destroys the bridge and shouts that the explorers are trapped. Zambo remains loyal, climbs the opposite tower and asks what to do, then helps pull food and ammunition across. Gomez represents betrayal and Zambo represents loyalty."},
+{"q":"Does Zambo deserve to be considered one of the heroes of the expedition? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Yes."]},
+{"k":"reason","h":"Reasoning","p":["After the betrayal the explorers have no way down. Zambo is their only link with the outside world."]},
+{"k":"evidence","h":"Evidence","p":["He climbs the opposite rock tower as soon as Gomez and the others are gone.","They use a thin rope to pull food and ammunition across, and he promises to stay below."]},
+{"k":"conclude","h":"Conclusion","p":["His practical loyalty keeps the expedition alive."]}],
+"ans":"Justify: Zambo deserves to be considered a hero. Reasoning: after Gomez destroys the bridge, the explorers are trapped on the plateau and need someone outside to help them. Evidence: Zambo climbs the opposite tower as soon as Gomez and the others are gone, shouts Tell me what to do, and helps them pull food and ammunition across the gap. He promises to stay below and help in any way he can."}
+]}

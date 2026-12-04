@@ -1,0 +1,17 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"What happens at the pterodactyl swamp?","qa":"ماذا يحدث عند مستنقع التيروداكتيل؟","a":"The creatures attack the explorers, who escape beneath thicker branches after Lord John fires his rifle.","aa":"تهاجم المخلوقات المستكشفين، فيهربون تحت أغصان أكثف بعد أن يطلق اللورد جون رصاصة."},
+{"q":"What does Malone see from the high tree?","qa":"ماذا يرى مالون من الشجرة العالية؟","a":"A broad lake and smoke rising near some caves.","aa":"بحيرة واسعة ودخانًا يتصاعد قرب بعض الكهوف."}]},
+{"n":"Apply","items":[
+{"q":"How should explorers protect a camp in an unknown place?","qa":"كيف يحمي المستكشفون معسكرهم في مكان مجهول؟","a":"They should keep fires burning and take turns on watch.","aa":"يجب أن يبقوا النار مشتعلة ويتناوبوا على الحراسة."},
+{"q":"What would you do if you found an unknown footprint near your camp?","qa":"ماذا تفعل إذا وجدت أثر قدم مجهولًا قرب معسكرك؟","a":"I would be careful and avoid theories until I have evidence, as Summerlee advises.","aa":"سأكون حذرًا وأتجنب النظريات حتى أجد دليلًا كما ينصح سمرلي."}]},
+{"n":"Analyze","items":[
+{"q":"How does Summerlee's role change in this chapter?","qa":"كيف يتغير دور سمرلي في هذا الفصل؟","a":"He stops doubting and joins Challenger in classifying the discoveries.","aa":"يتوقف عن الشك وينضم إلى تشالنجر في تصنيف الاكتشافات."},
+{"q":"How is the plateau both wonderful and dangerous?","qa":"كيف تكون الهضبة رائعة وخطرة معًا؟","a":"It has iguanodons and strange plants, but also predators and pterodactyls.","aa":"فيها إجوانودون ونباتات غريبة، وأيضًا مفترسات وتيروداكتيل."}]},
+{"n":"Evaluate","items":[
+{"q":"Were the explorers careful enough when they approached the swamp?","qa":"هل كان المستكشفون حذرين بما يكفي عند اقترابهم من المستنقع؟","a":"No, because the scientists were more excited than careful and the creatures saw them.","aa":"لا، لأن العلماء كانوا متحمسين أكثر من كونهم حذرين فرآهم أحد المخلوقات."},
+{"q":"Should they study the plateau while trapped?","qa":"هل يجب أن يدرسوا الهضبة وهم محاصرون؟","a":"Yes, but escape must remain an important goal.","aa":"نعم، لكن الهروب يجب أن يبقى هدفًا مهمًا."}]}
+],
+"jre":[
+{"q":"Has Challenger's claim been fully proved to the others by the end of the chapter?","qa":"هل ثبتت ادعاءات تشالنجر تمامًا للآخرين في نهاية الفصل؟","j":"Mostly yes.","ja":"نعم في الغالب.","r":"They have seen living prehistoric animals themselves.","ra":"لقد رأوا بأنفسهم حيوانات من عصور ما قبل التاريخ.","e":"Iguanodons in the glade and hundreds of pterodactyls at the swamp.","ea":"إجوانودون في المرج وعشرات التيروداكتيل عند المستنقع."}
+]}

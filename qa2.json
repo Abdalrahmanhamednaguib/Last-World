@@ -1,0 +1,17 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"Why does Challenger invite Malone back inside after the fight?","qa":"لماذا يدعو تشالنجر مالون للعودة إلى الداخل بعد الشجار؟","a":"Malone refuses to press charges and admits he was partly at fault, so Challenger's anger turns into respect.","aa":"لأن مالون رفض تقديم شكوى واعترف بأنه مخطئ جزئيًا، فتحول غضب تشالنجر إلى احترام."},
+{"q":"What did Maple White's sketchbook show?","qa":"ماذا أظهر دفتر رسومات مابل وايت؟","a":"It showed red cliffs, a rock tower with a tree, and a huge animal with plates on its back.","aa":"أظهر جروفًا حمراء وبرجًا صخريًا عليه شجرة وحيوانًا ضخمًا له صفائح على ظهره."}]},
+{"n":"Apply","items":[
+{"q":"How can you judge whether a surprising claim is true?","qa":"كيف تحكم على صحة ادعاء مفاجئ؟","a":"I would look for several different kinds of evidence that agree, as Challenger does.","aa":"سأبحث عن عدة أنواع مختلفة من الأدلة تتفق معًا كما يفعل تشالنجر."},
+{"q":"If a scientist were rude to you, would you still read his evidence?","qa":"لو كان عالم فظًا معك، هل ستقرأ أدلته؟","a":"Yes, because rude behavior does not make evidence false.","aa":"نعم، لأن السلوك الفظ لا يجعل الدليل خاطئًا."}]},
+{"n":"Analyze","items":[
+{"q":"How does Malone's attitude change during the chapter?","qa":"كيف يتغير موقف مالون خلال الفصل؟","a":"He begins as a doubtful reporter and ends believing that Challenger believes, and is starting to believe too.","aa":"يبدأ كصحفي متشكك وينتهي مصدقًا أن تشالنجر يؤمن بقصته، ثم يبدأ هو أيضًا في تصديقها."},
+{"q":"Why is the evidence stronger when taken together?","qa":"لماذا تكون الأدلة أقوى عندما تؤخذ معًا؟","a":"One item could be explained away, but the drawing, photograph, and wing all point to the same conclusion.","aa":"يمكن تفسير دليل واحد بشكل آخر، لكن الرسم والصورة والجناح كلها تشير إلى النتيجة نفسها."}]},
+{"n":"Evaluate","items":[
+{"q":"Was Challenger justified in keeping the location secret?","qa":"هل كان تشالنجر محقًا في إخفاء الموقع؟","a":"Partly. He was insulted by people who demanded directions, but secrecy made it harder to prove his claim.","aa":"جزئيًا. أهانه من طلبوا التفاصيل، لكن السرية جعلت إثبات ادعائه أصعب."},
+{"q":"Does his violent behavior weaken Challenger's case?","qa":"هل يضعف سلوكه العنيف قضية تشالنجر؟","a":"It weakens his reputation, but not the evidence itself.","aa":"يضعف سمعته ولكن لا يضعف الدليل نفسه."}]}
+],
+"jre":[
+{"q":"Can Challenger be considered a trustworthy scientist despite his rude behavior?","qa":"هل يمكن اعتبار تشالنجر عالمًا جديرًا بالثقة رغم فظاظته؟","j":"Yes, in his evidence, though not in his manners.","ja":"نعم في أدلته، لا في أسلوبه.","r":"His personality is separate from the quality of what he shows.","ra":"شخصيته منفصلة عن جودة ما يعرضه.","e":"He shows a sketchbook, a photograph, and a wing bone, and he is certain of what he saw.","ea":"يعرض دفترًا وصورة وعظم جناح، وهو متأكد مما رآه."}
+]}

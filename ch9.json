@@ -1,0 +1,57 @@
+{
+"id":9,"title":"The Hidden Way Home","pages":"58–64",
+"scenes":[
+{"narr":"Challenger leads them to a clearing where hot gas bubbles through a mud pool. Around it are bamboo tubes, leather straps, and a huge dried membrane."},
+{"who":"Summerlee","line":"What is that?"},
+{"who":"Challenger","line":"Our way down."},
+{"narr":"The test balloon shoots upward and pulls Challenger off his feet. Then the rope snaps."},
+{"who":"Summerlee","line":"You nearly killed us."},
+{"who":"Challenger","line":"A small technical problem. The principle is proved."},
+{"narr":"Maretas moves several stones at the back of a cave and reveals a small opening. He points at Malone, at the opening, and finally downwards."},
+{"who":"Malone","line":"A way out?"},
+{"narr":"That night, deep in the hidden passage, a red glow seems to block the way."},
+{"who":"Lord John","line":"The moon!"},
+{"who":"Summerlee","line":"At last. A plan that does not involve flying inside a dinosaur."},
+{"who":"Summerlee","line":"What is inside?"},
+{"who":"Challenger","line":"Scientific material."},
+{"who":"Summerlee","line":"That answer usually means trouble."},
+{"narr":"At dawn they see many fires. A rescue party has arrived with twenty men, ropes, and equipment."},
+{"who":"Zambo","line":"You come back! I knew you would come back!"}
+],
+"timeline":[
+{"t":"The balloon","e":"Challenger collects hydrogen gas from a mud pool in a huge dried membrane. The first test works far too well and the rope snaps."},
+{"t":"Zambo's news","e":"Malone visits Zambo twice. A messenger has gone to find stronger ropes and more men."},
+{"t":"Maretas","e":"He leads Malone up a narrow stair and reveals a small opening behind a stone wall."},
+{"t":"The passage","e":"Challenger, Summerlee, and Lord John follow with lamps and rope. They crawl over loose rock, then see the moon."},
+{"t":"Secret departure","e":"They leave without telling the Accala. Challenger insists on carrying a large wooden case."},
+{"t":"Rescue","e":"They descend by rope. At dawn they find Zambo and a rescue party of twenty men."},
+{"t":"The journey home","e":"They go down the Amazon, reach Para, and sail for England. Malone wonders what Gladys will say."}
+],
+"highlights":[
+{"q":"We had learned to depend on one another.","why":"What the lost world taught them."},
+{"q":"I had not realized how strongly I had missed ordinary earth.","why":"Malone's relief on reaching the ground."},
+{"q":"The opening was too small to have been noticed easily from below, and the cliff curved over it.","why":"Why no one had seen the second exit."},
+{"q":"I wondered what she would say when she saw me again.","why":"Ends the chapter with Gladys on his mind."}
+],
+"mcq":[
+{"q":"What does Challenger use to make the balloon rise?","o":["Hot air from a fire","Hydrogen gas from a mud pool","Steam","Wind"],"a":1,"why":"He collected the gas inside the large membrane."},
+{"q":"Why does the first test fail?","o":["The balloon is too small","It lifts too strongly and the rope snaps","Summerlee cuts it","It rains"],"a":1,"why":"The balloon and stone disappear into the sky."},
+{"q":"How does Maretas help the explorers?","o":["He carries them down","He shows Malone a hidden opening","He gives them rope","He fights Gomez"],"a":1,"why":"He moves several stones at the back wall and points downwards."},
+{"q":"What do the explorers see at the end of the tunnel?","o":["The Accala","A round opening in the cliff showing the full moon","A river","A lake"],"a":1,"why":"It was a second exit from the plateau."},
+{"q":"Why do they leave the Accala secretly?","o":["They are angry","They are no longer sure the Accala would allow them to go","Maretas told them to","They stole food"],"a":1,"why":"The Accala had treated them generously."},
+{"q":"What is waiting for the explorers below?","o":["A rescue party of twenty men with ropes and equipment","Gomez","The ape-men","Nothing"],"a":0,"why":"Zambo runs toward them with a huge smile."}
+],
+"essay":[
+{"q":"Analyze what the hidden passage suggests about the limits of Challenger's scientific plans and the value of local knowledge.","steps":[
+{"k":"idea","h":"Contrast","p":["Challenger's balloon is ambitious but fails.","Maretas's passage is simple and works."]},
+{"k":"evidence","h":"Details","p":["The balloon nearly carries Challenger away.","Maretas shows Malone the opening and the group climbs down by rope."]},
+{"k":"reason","h":"Meaning","p":["Science and intelligence do not solve everything.","Local knowledge can be more reliable."]},
+{"k":"conclude","h":"Close","p":["The expedition escapes thanks to the Accala's own knowledge."]}],
+"ans":"Challenger's balloon is clever, but it fails: the first test shoots upward, pulls him off his feet and snaps the rope. The way out is found instead by Maretas, who knows a hidden opening behind the stones of a cave. This suggests that scientific plans have limits and that local knowledge can be more reliable. The explorers' escape depends on the help of the people they thought they were leaving behind."},
+{"q":"Is Maretas the key person in the explorers' escape? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Yes, mostly."]},
+{"k":"reason","h":"Reasoning","p":["Without him they would not have found the exit.","Challenger's balloon failed and the Accala refused to help."]},
+{"k":"evidence","h":"Evidence","p":["He moves the stones and shows Malone the way.","The passage leads to the moon opening and then to the rope descent."]},
+{"k":"conclude","h":"Conclusion","p":["Zambo and the rescue party matter, but Maretas makes the escape possible."]}],
+"ans":"Justify: Maretas is the key person in the escape. Reasoning: the Accala refused to help and Challenger's balloon failed, so there was no other way down. Evidence: Maretas secretly shows Malone a hidden opening, which leads through a long passage to a round opening in the cliff. Zambo and the rescue party also help below, but without Maretas the explorers would not have found the exit."}
+]}

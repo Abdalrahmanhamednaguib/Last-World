@@ -1,0 +1,55 @@
+{
+"id":8,"title":"The Battle for the Plateau","pages":"51–57",
+"scenes":[
+{"narr":"The Accala force moves toward the forest in a long line. The ape-men rush from the trees with heavy clubs. The Accala are faster."},
+{"narr":"After more than an hour, the ape-men begin to retreat. At their tree settlement the fighting is fierce but short."},
+{"who":"Summerlee","line":"I have seen enough battles for one lifetime. Now let us return to science - and then, if possible, to London."},
+{"narr":"At Lake Gladys they see creatures with long necks and powerful swimming bodies. The professors say plesiosaurs."},
+{"narr":"The Accala show, with signs and drawings, that an old passage once connected the cliffs with the land below."},
+{"who":"Malone","line":"So there was a road."},
+{"who":"Summerlee","line":"There was. That is not the same as saying there is one now."},
+{"narr":"The Accala smile and refuse when the explorers ask for long ropes and timber."},
+{"who":"Zambo","line":"Help will come. I stay here!"},
+{"who":"Challenger","line":"I require several days, and I require that none of you interfere."},
+{"who":"Summerlee","line":"That sentence has never led to anything peaceful."},
+{"who":"Malone","line":"What are you doing there?"},
+{"who":"Lord John","line":"Studying."},
+{"narr":"Lord John will say no more."}
+],
+"timeline":[
+{"t":"The battle","e":"The Accala use arrows and spears, and the explorers use their rifles only when the fighting comes close. One blow breaks Summerlee's rifle."},
+{"t":"Victory","e":"The power of the ape-men is broken. Malone finds little joy in it, while Challenger sees a turning point in history."},
+{"t":"A better position","e":"The Accala treat the explorers as honored allies. Lord John chooses to camp nearby instead of in the caves."},
+{"t":"New discoveries","e":"Plesiosaur-like creatures in the lake, iguanodons herded like cattle, a Phorusrhacos skull, and a toxodon."},
+{"t":"The lost road","e":"An earthquake blocked the upper part of the old passage about a year earlier."},
+{"t":"Refusal","e":"The Accala believe the rifles brought victory and want the explorers as protectors. Only Maretas shows sympathy."},
+{"t":"Secret plans","e":"Challenger announces a plan. Lord John makes private trips to the pterodactyl swamp in a cage of bent canes."}
+],
+"highlights":[
+{"q":"It was a harsh ending to a conflict that had lasted for generations, and I found little joy in it.","why":"Malone's feeling after the victory."},
+{"q":"If we died on the plateau, most of that knowledge would disappear with us.","why":"Why escape is more urgent after the discoveries."},
+{"q":"We had survived dinosaurs, betrayal, captivity, and battle. Our final enemy was the cliff itself.","why":"Closing line of the chapter."},
+{"q":"There was a road.","why":"Malone and Summerlee on the old passage."}
+],
+"mcq":[
+{"q":"What is the result of the battle?","o":["The ape-men win","The power of the ape-men is broken","The Accala leave","Nobody wins"],"a":1,"why":"Their organized resistance ended."},
+{"q":"Why does Lord John keep the camp separate from the Accala caves?","o":["He dislikes them","He does not want to depend completely on people whose language they cannot understand","There is no room","Challenger insists"],"a":1,"why":"They chose to camp nearby."},
+{"q":"Why are the Accala unwilling to help the explorers leave?","o":["They do not understand","They believe the explorers' weapons brought victory and want them as protectors","They are afraid","They have no rope"],"a":1,"why":"They refuse long ropes, strong leather strips, and timber."},
+{"q":"Who shows sympathy toward the explorers?","o":["Maretas, the young chief","Gomez","The ape-men","The old chief"],"a":0,"why":"He watched their failed attempts and seemed troubled."},
+{"q":"What happened to the old passage?","o":["It is hidden by a lake","An earthquake blocked the upper part about a year earlier","It was destroyed by Gomez","It never existed"],"a":1,"why":"That explains how Maple White entered in the past."},
+{"q":"What does Lord John say he is doing at the swamp?","o":["Hunting","Studying","Fishing","Looking for Zambo"],"a":1,"why":"He will not tell Malone more."}
+],
+"essay":[
+{"q":"Analyze why the explorers' growing collection of scientific evidence makes escape more urgent, not less.","steps":[
+{"k":"idea","h":"Main point","p":["More discoveries means more knowledge that must reach the world."]},
+{"k":"evidence","h":"Details","p":["They find plesiosaur-like creatures, a toxodon, a Phorusrhacos skull.","Summerlee collects insects and plants; Challenger takes notes on reptiles and geology."]},
+{"k":"reason","h":"Risk","p":["If they die on the plateau most of it disappears with them."]},
+{"k":"conclude","h":"Close","p":["Science and survival now depend on the same goal: getting home."]}],
+"ans":"The explorers' discoveries could change what people understand about natural history. But if they died on the plateau, most of that knowledge would disappear with them. Every new creature they collect, from the plesiosaurs to the toxodon, increases the value of their evidence and the need to carry it home. That is why scientific success makes the problem of escape more urgent."},
+{"q":"Are the Accala justified in wanting the explorers to remain on the plateau? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Partly: their fear is understandable but forcing the explorers to stay is not fair."]},
+{"k":"reason","h":"Both sides","p":["The Accala need protection from the ape-men and dangerous predators.","The explorers have the right to return home."]},
+{"k":"evidence","h":"Evidence","p":["Accala think the rifles brought them victory and refuse ropes and timber.","The explorers' evidence cannot reach the world if they stay."]},
+{"k":"conclude","h":"Conclusion","p":["Their wish is understandable, but they should help rather than refuse."]}],
+"ans":"Justify: the Accala's wish is understandable but only partly justified. Reasoning: they want protection and believe the rifles brought victory, but the explorers also have the right to return home. Evidence: whenever the explorers ask for long ropes, strong leather strips or timber for an escape bridge, the Accala smile and refuse. Only Maretas shows sympathy."}
+]}

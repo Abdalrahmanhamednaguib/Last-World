@@ -1,0 +1,17 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"Why does Challenger send the Esmeralda back?","qa":"لماذا يعيد تشالنجر السفينة إزميرالدا؟","a":"Rapids are ahead and a steam launch cannot continue.","aa":"لأن أمامهم منحدرات مائية ولا يمكن للقارب البخاري المتابعة."},
+{"q":"Who destroys the bridge, and why?","qa":"من يدمر الجسر ولماذا؟","a":"Gomez does it because Lord John ended the power of Pedro Lopez, his brother.","aa":"غوميز يفعل ذلك لأن اللورد جون أنهى نفوذ بيدرو لوبيز، شقيقه."}]},
+{"n":"Apply","items":[
+{"q":"What safety step would you take before crossing a tree bridge?","qa":"ما خطوة السلامة التي تتخذها قبل عبور جسر شجرة؟","a":"I would cross one person at a time and use a rope.","aa":"سأعبر شخصًا واحدًا في كل مرة وأستخدم حبلًا."},
+{"q":"How should a team respond when the planned route is blocked?","qa":"كيف يتصرف الفريق عندما يُغلق الطريق المخطط؟","a":"It should look for another way, as they use the tower and the tree.","aa":"يجب أن يبحث عن طريق آخر كما فعلوا باستخدام البرج والشجرة."}]},
+{"n":"Analyze","items":[
+{"q":"How are Zambo and Gomez contrasted?","qa":"كيف يتقابل زامبو وغوميز؟","a":"Gomez betrays them out of revenge, while Zambo stays loyal and helps.","aa":"غوميز يخونهم انتقامًا، بينما يبقى زامبو مخلصًا ويساعد."},
+{"q":"How does the flying creature develop the conflict between evidence and doubt?","qa":"كيف يطوّر المخلوق الطائر الصراع بين الدليل والشك؟","a":"Challenger calls it a pterodactyl, Summerlee a large bird, and Lord John says he has never seen such a bird.","aa":"يسميه تشالنجر بتيروداكتيل، وسمرلي طائرًا كبيرًا، واللورد جون يقول إنه لم ير طائرًا مثله."}]},
+{"n":"Evaluate","items":[
+{"q":"Was the scientific goal worth the risk of crossing?","qa":"هل كان الهدف العلمي يستحق مخاطرة العبور؟","a":"It is understandable, but it was risky and needed careful planning.","aa":"مفهوم، لكنه خطر ويحتاج تخطيطًا دقيقًا."},
+{"q":"Should Lord John have been more careful about Gomez?","qa":"هل كان على اللورد جون أن يكون أكثر حذرًا من غوميز؟","a":"Perhaps, but he did not know Gomez's plan before the betrayal.","aa":"ربما، لكنه لم يكن يعرف خطة غوميز قبل الخيانة."}]}
+],
+"jre":[
+{"q":"Do Lord John's past actions help explain Gomez's betrayal?","qa":"هل تفسر أفعال اللورد جون الماضية خيانة غوميز؟","j":"Yes, they explain the motive but do not justify it.","ja":"نعم، تفسر الدافع لكنها لا تبرر الخيانة.","r":"Gomez treats the end of his brother's power as a personal injury.","ra":"يعتبر غوميز إنهاء نفوذ أخيه إساءة شخصية.","e":"He shouts that Pedro Lopez was his brother and that he has waited years.","ea":"يصرخ بأن بيدرو لوبيز كان أخاه وأنه انتظر سنوات."}
+]}

@@ -1,0 +1,17 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"How does the battle change the explorers' position?","qa":"كيف تغير المعركة وضع المستكشفين؟","a":"The Accala treat them as honored allies and they can travel more safely.","aa":"يعامل الأكالا المستكشفين كحلفاء مكرّمين ويصبح السفر أكثر أمانًا."},
+{"q":"Why do the Accala refuse to help the explorers leave?","qa":"لماذا يرفض الأكالا مساعدة المستكشفين على المغادرة؟","a":"They think the rifles brought victory and want the explorers as protectors.","aa":"يعتقدون أن البنادق جلبت النصر ويريدون المستكشفين حماة لهم."}]},
+{"n":"Apply","items":[
+{"q":"How should a team plan an escape when its helpers refuse?","qa":"كيف يخطط فريق للهروب عندما يرفض مساعدوه؟","a":"It should look for secret help, like Maretas, or build its own solution.","aa":"يبحث عن مساعدة سرية مثل ماريتاس أو يبني حله بنفسه."},
+{"q":"How can explorers protect their scientific records?","qa":"كيف يحمي المستكشفون سجلاتهم العلمية؟","a":"By escaping and carrying them to the outside world.","aa":"بالهروب وحملها إلى العالم الخارجي."}]},
+{"n":"Analyze","items":[
+{"q":"Why does evidence make escape more urgent?","qa":"لماذا تجعل الأدلة الهروب أكثر إلحاحًا؟","a":"If they die on the plateau, most of the knowledge disappears with them.","aa":"إذا ماتوا على الهضبة تضيع معظم المعرفة معهم."},
+{"q":"How do Malone and Challenger react differently to the end of the battle?","qa":"كيف يختلف رد فعل مالون وتشالنجر عند نهاية المعركة؟","a":"Malone finds little joy, while Challenger sees a turning point in history.","aa":"مالون لا يجد فرحًا يُذكر، وتشالنجر يراها نقطة تحول في التاريخ."}]},
+{"n":"Evaluate","items":[
+{"q":"Was Lord John wise to keep the camp separate?","qa":"هل كان اللورد جون حكيمًا في إبقاء المعسكر منفصلًا؟","a":"Yes, because he did not want to depend on people whose language they did not understand.","aa":"نعم لأنه لم يرد الاعتماد كليًا على أناس لا يفهمون لغتهم."},
+{"q":"Should they keep exploring despite the predators?","qa":"هل يجب أن يواصلوا الاستكشاف رغم المفترسات؟","a":"Yes, but only with caution, as Lord John uses weapons and safe paths.","aa":"نعم لكن بحذر كما يفعل اللورد جون بالأسلحة والمسارات الآمنة."}]}
+],
+"jre":[
+{"q":"Are the Accala justified in wanting the explorers to stay?","qa":"هل الأكالا محقون في رغبتهم في بقاء المستكشفين؟","j":"Partly.","ja":"جزئيًا.","r":"They want protection, but the explorers have the right to go home.","ra":"يريدون الحماية لكن للمستكشفين الحق في العودة إلى ديارهم.","e":"They refuse ropes and timber for an escape bridge, but Maretas shows sympathy.","ea":"يرفضون الحبال والخشب لجسر الهروب، لكن ماريتاس يتعاطف."}
+]}

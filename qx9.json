@@ -1,0 +1,30 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"How does Challenger plan to bring the explorers down from the plateau?","qa":"كيف يخطط تشالنجر لإنزال المستكشفين من الهضبة؟","a":"He collects hydrogen gas from a mud pool in a huge dried membrane to make a balloon.","aa":"يجمع غاز الهيدروجين من بركة طين في غشاء مجفف ضخم ليصنع بالونًا."},
+{"q":"What does Maretas reveal to Malone?","qa":"ماذا يكشف ماريتاس لمالون؟","a":"He moves stones at the back of a cave and shows a small opening that leads down.","aa":"يزيح أحجارًا في مؤخرة كهف ويُري فتحة صغيرة تقود إلى الأسفل."},
+{"q":"What is waiting for the explorers when they reach the bottom?","qa":"ماذا ينتظر المستكشفين عندما يصلون إلى الأسفل؟","a":"A rescue party of twenty men with ropes and equipment, and Zambo.","aa":"فريق إنقاذ من عشرين رجلًا بالحبال والمعدات، وزامبو."}]},
+{"n":"Apply","items":[
+{"q":"Why is it important to test a plan on a small scale first?","qa":"لماذا من المهم اختبار خطة على نطاق صغير أولًا؟","a":"Because the test shows problems safely, as Challenger's balloon rises too fast and the rope snaps.","aa":"لأن الاختبار يُظهر المشاكل بأمان كما يرتفع بالون تشالنجر بسرعة ويقطع الحبل."}]},
+{"n":"Analyze","items":[
+{"q":"How does the moon create a moment of relief in the tunnel?","qa":"كيف يصنع القمر لحظة ارتياح في النفق؟","a":"They see a red glow that seems to block the way, but it is the full moon at the exit.","aa":"يرون وهجًا أحمر يبدو كأنه يسد الطريق لكنه القمر المكتمل عند المخرج."},
+{"q":"What does Zambo's greeting at the end show?","qa":"ماذا تُظهر تحية زامبو في النهاية؟","a":"It shows his loyalty and faith, because he says he always knew they would come back.","aa":"تُظهر ولاءه وثقته لأنه يقول إنه كان يعلم دائمًا أنهم سيعودون."}]},
+{"n":"Evaluate","items":[
+{"q":"Was Challenger's balloon a good plan?","qa":"هل كان بالون تشالنجر خطة جيدة؟","a":"It was clever but unsafe, because the first test nearly pulled Challenger away.","aa":"كانت ذكية لكنها غير آمنة لأن الاختبار الأول كاد يأخذ تشالنجر بعيدًا."}]}
+],
+"jre":[
+{"q":"Is it right for the explorers to leave without telling the Accala?","qa":"هل من الصواب أن يغادر المستكشفون دون إخبار الأكالا؟","j":"Understandable, but not ideal.","ja":"مفهوم لكنه ليس مثاليًا.","r":"They were not sure the Accala would allow them to go, but the Accala had treated them generously.","ra":"لم يكونوا متأكدين أن الأكالا سيسمحون لهم لكن الأكالا عاملوهم بكرم.","e":"The Accala had refused ropes and timber, but Maretas himself helped them with the opening.","ea":"رفض الأكالا الحبال والخشب لكن ماريتاس نفسه ساعدهم بالفتحة."}
+],
+"sum":[
+{"q":"Explain how Challenger makes and tests his balloon.","qa":"اشرح كيف يصنع تشالنجر بالونه ويختبره.","a":"He collects hydrogen from a mud pool in a large dried membrane, and the first test lifts so strongly that the rope snaps.","aa":"يجمع الهيدروجين من بركة طين في غشاء جاف كبير ويرتفع الاختبار الأول بقوة حتى ينقطع الحبل."},
+{"q":"Analyze why Challenger's plan fails and Maretas's plan works.","qa":"حلّل لماذا تفشل خطة تشالنجر وتنجح خطة ماريتاس.","a":"The balloon is ambitious but hard to control, while the hidden passage is simple and already exists.","aa":"البالون طموح لكن يصعب التحكم فيه بينما الممر المخفي بسيط وموجود أصلًا."},
+{"q":"Explain how Maretas shows the way to the hidden opening.","qa":"اشرح كيف يُري ماريتاس الطريق إلى الفتحة المخفية.","a":"He leads Malone up a stair, moves stones in a cave and points at Malone, at the opening and downwards.","aa":"يقود مالون عبر سلم ويزيح أحجارًا في كهف ويشير إلى مالون وإلى الفتحة وإلى الأسفل."},
+{"q":"Analyze how the journey through the passage is described.","qa":"حلّل كيف يوصف السير عبر الممر.","a":"They carry lamps and rope, crawl over loose rock, and finally see the moon, which builds tension and relief.","aa":"يحملون مصابيح وحبلًا ويزحفون فوق صخور سائبة وأخيرًا يرون القمر مما يبني التوتر والارتياح."},
+{"q":"Explain why the explorers leave the plateau secretly.","qa":"اشرح لماذا يغادر المستكشفون الهضبة سرًا.","a":"They are no longer sure the Accala will let them go, so they leave quietly with only essentials and Challenger's heavy case.","aa":"لم يعودوا متأكدين أن الأكالا سيسمحون لهم بالرحيل فيغادرون بهدوء مع الأساسيات وصندوق تشالنجر الثقيل."},
+{"q":"Analyze what the rescue party's arrival shows about Zambo.","qa":"حلّل ماذا يُظهر وصول فريق الإنقاذ عن زامبو.","a":"He kept his promise to stay and bring help, which proves his loyalty and practical intelligence.","aa":"حافظ على وعده بالبقاء وجلب المساعدة مما يثبت ولاءه وذكاءه العملي."},
+{"q":"Evaluate the lesson the explorers learn about depending on one another.","qa":"قيّم الدرس الذي يتعلمه المستكشفون عن الاعتماد على بعضهم.","a":"They survive because each brings a strength, so teamwork matters more than any one person's pride.","aa":"ينجون لأن كلًا منهم يقدم نقطة قوة، فالعمل الجماعي أهم من كبرياء أي فرد."},
+{"q":"Evaluate whether leaving the Accala behind was fair after they helped the explorers.","qa":"قيّم هل كان ترك الأكالا عادلًا بعد أن ساعدوا المستكشفين.","a":"It is partly unfair, but the explorers needed to bring their knowledge to the world and Maretas helped them leave.","aa":"فيه ظلم جزئي لكن المستكشفين احتاجوا إلى نقل معرفتهم إلى العالم وماريتاس ساعدهم على المغادرة."}
+],
+"sumjre":[
+{"q":"Is Maretas the key person in the explorers' escape?","qa":"هل ماريتاس هو الشخص الأساسي في هروب المستكشفين؟","j":"Yes, mostly.","ja":"نعم في الغالب.","r":"Without him they would not have found the exit.","ra":"بدونه ما كانوا ليجدوا المخرج.","e":"He moves the stones and shows Malone the opening, and the passage leads to the rope descent.","ea":"يزيح الأحجار ويُري مالون الفتحة ويقود الممر إلى النزول بالحبال."},
+{"q":"Is the explorers' return a complete victory?","qa":"هل عودة المستكشفين انتصار كامل؟","j":"Mostly.","ja":"في الغالب.","r":"They escape safely with evidence, but they leave friends behind and still face doubters.","ra":"ينجون بسلام مع الأدلة لكنهم يتركون أصدقاء خلفهم وما زال أمامهم المشككون.","e":"They meet Zambo and the rescue party, and Malone wonders what Gladys will say.","ea":"يلتقون بزامبو وفريق الإنقاذ ويتساءل مالون ماذا ستقول جلاديس."}
+]}

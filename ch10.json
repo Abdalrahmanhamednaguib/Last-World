@@ -1,0 +1,56 @@
+{
+"id":10,"title":"Proof Before the World","pages":"65–71",
+"scenes":[
+{"narr":"The Zoological Institute. Summerlee has given the main report, but a scientist argues that photographs can be altered and specimens could come from other places."},
+{"who":"Challenger","line":"What evidence would satisfy you?"},
+{"who":"Sceptic","line":"The animal itself."},
+{"narr":"Challenger smiles. Malone and Zambo bring the heavy wooden case. Challenger opens the lid. A leathery head appears."},
+{"narr":"A living pterodactyl climbs onto the edge of the box, circles the hall once, and flies out of an open window into the London night."},
+{"narr":"Afterwards, at Gladys's house."},
+{"who":"Gladys","line":"Edward! You are back."},
+{"who":"Gladys","line":"Edward, this is my husband, William Potts."},
+{"who":"Malone","line":"I thought you wanted a man of adventure."},
+{"who":"Gladys","line":"Perhaps I learned that I wanted a quieter life."},
+{"narr":"In Lord John's rooms, the four explorers meet again."},
+{"who":"Lord John","line":"I have one final surprise."},
+{"who":"Lord John","line":"Remember the blue clay in the pterodactyl swamp? I have seen blue volcanic clay like that before - in a diamond mine. That is why I kept going back."},
+{"who":"Lord John","line":"And you, Malone? I suppose you will marry and settle down."},
+{"who":"Malone","line":"Not yet. If you will take me, I would rather go with you."}
+],
+"timeline":[
+{"t":"The special meeting","e":"Summerlee gives the main report without revealing the exact location. Some scientists remain unconvinced."},
+{"t":"The proof","e":"Challenger opens the wooden case and a living pterodactyl flies around the hall and out of the window."},
+{"t":"Gladys","e":"Malone learns she is married to William Potts. Her letter to him never arrived."},
+{"t":"Understanding","e":"Over the next week his disappointment becomes less painful. His life no longer needs her approval to have value."},
+{"t":"The diamonds","e":"Lord John kept going back to the blue clay because he had seen it in a diamond mine. The stones are worth at least two hundred thousand pounds."},
+{"t":"Plans","e":"Challenger will build a private museum, Summerlee will retire from teaching, and Lord John will plan another expedition."},
+{"t":"The ending","e":"Malone chooses to join Lord John again. Courage is a choice made again and again."}
+],
+"highlights":[
+{"q":"This time Summerlee was not the skeptic. He was a witness.","why":"Summerlee's change."},
+{"q":"No one laughed at Professor Challenger after that.","why":"The effect of the living pterodactyl."},
+{"q":"My life no longer needed Gladys's approval to have value.","why":"Malone grows beyond his first motive."},
+{"q":"Courage is a choice made again and again - when the road is uncertain, when fear is real, and when someone else is depending on you.","why":"The final lesson of the novel."}
+],
+"mcq":[
+{"q":"Why does the living pterodactyl convince the audience?","o":["It speaks","The sceptic asked for the animal itself and it cannot be called a fake photograph","It is very large","It is white"],"a":1,"why":"Photographs, drawings and bones could all be questioned."},
+{"q":"What happens to Malone's relationship with Gladys?","o":["They marry","She is married to William Potts","She goes to South America","She leaves London"],"a":1,"why":"Her letter to him never reached him."},
+{"q":"How does Lord John discover the diamonds?","o":["He finds them in the river","He recognizes blue volcanic clay from a diamond mine","Zambo tells him","Challenger finds them"],"a":1,"why":"That is why he kept going back to the swamp."},
+{"q":"How will the profits be shared?","o":["Lord John keeps them","In four equal shares","Challenger takes half","They are given to the Accala"],"a":1,"why":"Worth at least two hundred thousand pounds."},
+{"q":"What does Malone decide at the end?","o":["To marry and settle down","To join Lord John's next expedition","To write a book only","To go to Para"],"a":1,"why":"So my first great adventure ended with the promise of another."},
+{"q":"What does Malone learn about courage?","o":["It is a prize one can win","It is a choice made again and again when someone else is depending on you","It is only for scientists","It is not important"],"a":1,"why":"He says the lost world taught him otherwise."}
+],
+"essay":[
+{"q":"To what extent does the ending complete the theme of courage that begins in chapter 1?","steps":[
+{"k":"idea","h":"The beginning","p":["Gladys says courage is part of a man's character."]},
+{"k":"reason","h":"The journey","p":["Malone first wants to impress her; in chapter 6 he learns that real courage is helping others."]},
+{"k":"evidence","h":"The ending","p":["Courage is a choice made again and again.","He chooses a new expedition without Gladys's approval."]},
+{"k":"conclude","h":"Close","p":["The ending fully completes the theme."]}],
+"ans":"The ending almost completely completes the theme. In chapter 1 Gladys says that a truly brave man acts because courage is part of his character. Malone first wants to prove himself to her, but during the journey he learns that real courage is going back into danger because other people need you. At the end he understands that courage is a choice made again and again, and he chooses another expedition even though Gladys has married someone else."},
+{"q":"By the end of the novel, is Malone a hero according to the lesson he has learned about courage? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Yes."]},
+{"k":"reason","h":"Reasoning","p":["The story values courage that is chosen repeatedly and for others, not courage to look heroic."]},
+{"k":"evidence","h":"Evidence (final chapter + earlier chapter)","p":["Chapter 6: he returns into danger with Lord John to rescue Challenger and Summerlee.","Chapter 10: he says his life no longer needs Gladys's approval and chooses a new expedition."]},
+{"k":"conclude","h":"Conclusion","p":["He is a hero in the sense the story values, not because he looks heroic."]}],
+"ans":"Justify: Malone is a hero according to the lesson he has learned. Reasoning: the story values courage that is a choice made again and again, especially when someone else is depending on you, rather than courage meant to look heroic. Evidence: in chapter 6 he goes back into danger with Lord John to help Challenger and Summerlee, and in chapter 10 he says his life no longer needs Gladys's approval and chooses to join another expedition."}
+]}

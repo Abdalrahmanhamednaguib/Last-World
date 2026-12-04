@@ -1,0 +1,17 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"Why does Summerlee agree to test Challenger's claims in person?","qa":"لماذا يوافق سمرلي على اختبار ادعاءات تشالنجر بنفسه؟","a":"Challenger challenges him in public, and Summerlee wants proof that can be tested.","aa":"لأن تشالنجر تحداه علنًا، وسمرلي يريد دليلًا يمكن اختباره."},
+{"q":"Why does Challenger send a blank sheet of paper?","qa":"لماذا يرسل تشالنجر ورقة فارغة؟","a":"He plans to guide the expedition himself and wants to avoid reporters and curious travelers.","aa":"لأنه ينوي قيادة البعثة بنفسه ويريد تجنب الصحفيين والمسافرين الفضوليين."}]},
+{"n":"Apply","items":[
+{"q":"What qualities would you look for when choosing a team for a dangerous journey?","qa":"ما الصفات التي تبحث عنها عند اختيار فريق لرحلة خطرة؟","a":"I would choose people with different skills, honesty, and calm under pressure.","aa":"سأختار أشخاصًا بمهارات مختلفة وأمانة وهدوء تحت الضغط."},
+{"q":"How should a team handle two members who always argue?","qa":"كيف يتعامل الفريق مع عضوين يتجادلان دائمًا؟","a":"A calm member like Lord John can keep the arguments from becoming serious.","aa":"عضو هادئ مثل اللورد جون يمكنه منع الجدال من أن يصبح خطيرًا."}]},
+{"n":"Analyze","items":[
+{"q":"How do the four main members bring different strengths?","qa":"كيف يقدم الأعضاء الأربعة نقاط قوة مختلفة؟","a":"Challenger leads and knows the way, Summerlee questions, Lord John knows the country and survival, and Malone records the journey.","aa":"تشالنجر يقود ويعرف الطريق، وسمرلي يشكك، واللورد جون يعرف المنطقة والنجاة، ومالون يسجل الرحلة."},
+{"q":"How does Malone's last talk with Gladys show a change?","qa":"كيف يُظهر حديث مالون الأخير مع جلاديس تغيرًا؟","a":"He does not say he is doing it for her, because he remembers that courage should not be only for approval.","aa":"لا يقول إنه يفعل ذلك من أجلها لأنه يتذكر أن الشجاعة لا يجب أن تكون لنيل الإعجاب فقط."}]},
+{"n":"Evaluate","items":[
+{"q":"Was Malone's public volunteering courageous, impulsive, or both?","qa":"هل كان تطوع مالون العلني شجاعًا أم متهورًا أم الاثنين؟","a":"Both. He stands almost without deciding, but he accepts real danger.","aa":"الاثنان. يقف تقريبًا دون أن يقرر، لكنه يقبل خطرًا حقيقيًا."},
+{"q":"Was Challenger's secrecy about joining sensible?","qa":"هل كانت سرية تشالنجر بشأن انضمامه منطقية؟","a":"Partly. It avoided followers, but it surprised his companions.","aa":"جزئيًا. جنّبته المتابعين لكنها فاجأت رفاقه."}]}
+],
+"jre":[
+{"q":"Is Summerlee's skepticism valuable to the expedition?","qa":"هل شك سمرلي مفيد للبعثة؟","j":"Yes.","ja":"نعم.","r":"Questioning an extraordinary claim makes the final proof more trustworthy.","ra":"التشكيك في ادعاء استثنائي يجعل الدليل النهائي أكثر موثوقية.","e":"He asks for proof that can be tested, and he is willing to risk a long journey to find the truth.","ea":"يطلب دليلًا يمكن اختباره، ومستعد لمخاطرة رحلة طويلة ليعرف الحقيقة."}
+]}

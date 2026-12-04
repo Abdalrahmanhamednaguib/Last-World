@@ -1,0 +1,53 @@
+{
+"id":1,"title":"A Dream of Adventure","pages":"3–8",
+"scenes":[
+{"narr":"London. Edward Malone, a young reporter on the Daily Gazette, has just asked Gladys Hungerton to marry him."},
+{"who":"Gladys","line":"I love a man who has done something brave. Someone who has faced danger, traveled into the unknown, and proved that he can act when it matters."},
+{"who":"Malone","line":"So I must discover a new country before you will consider me?"},
+{"who":"Gladys","line":"Not for me. If a man is truly brave, he does not act just to impress someone else. He acts because courage is part of his character."},
+{"narr":"The next evening Malone goes straight to his editor, Mr McArdle."},
+{"who":"McArdle","line":"You want danger? Most sensible people want to avoid it."},
+{"who":"Malone","line":"I want a real story, sir. Something difficult."},
+{"who":"McArdle","line":"Perhaps I do have a job for you. Have you heard of Professor George Edward Challenger?"},
+{"narr":"At the Savage Club, Malone asks his friend Tarp Henry for advice."},
+{"who":"Tarp Henry","line":"He is clever, but impossible. He argues with everyone. If you want to speak to him, do not mention newspapers."},
+{"narr":"Wednesday, Kensington. Mrs Challenger stops Malone in the hall."},
+{"who":"Mrs Challenger","line":"Then I should warn you. George is a perfectly impossible person. If he becomes angry, do not argue too long."},
+{"who":"Challenger","line":"Well? You are the young man who has difficulty understanding plain science?"}
+],
+"timeline":[
+{"t":"The proposal","e":"Malone asks Gladys to marry him. She says she values their friendship but does not love him in the way he hoped."},
+{"t":"Her idea of courage","e":"Gladys says she loves a man who has done something brave, but not one who acts just to impress someone else."},
+{"t":"The next evening","e":"Malone asks Mr McArdle for a dangerous assignment. McArdle sends him to interview Professor Challenger."},
+{"t":"Savage Club","e":"Tarp Henry warns him not to mention newspapers. Malone copies a complicated sentence from Challenger's latest paper."},
+{"t":"The letter","e":"Malone pretends to be a young student who admires Challenger. Two days later Challenger gives him an appointment for eleven o'clock on Wednesday."},
+{"t":"Wednesday, Kensington","e":"Austin opens the door, Mrs Challenger warns Malone, and Challenger's deep voice roars from behind a closed door."}
+],
+"highlights":[
+{"q":"He acts because courage is part of his character.","why":"Gladys's idea of courage. It returns in the last chapter."},
+{"q":"London suddenly seemed too safe.","why":"Shows why Malone wants a challenge."},
+{"q":"Most people think he is either mistaken or lying. Find out which.","why":"McArdle gives Malone his mission."},
+{"q":"I had entered looking for adventure. I had found it sooner than I expected.","why":"Ends the chapter with suspense."}
+],
+"mcq":[
+{"q":"Why does Gladys refuse Malone?","o":["She is already married","She loves a man who has done something brave","She dislikes journalists","She wants to move to America"],"a":1,"why":"She says she loves a man who has faced danger and proved he can act when it matters."},
+{"q":"Who is Mr McArdle?","o":["Malone's friend at the Savage Club","A servant in Challenger's house","Malone's editor at the Daily Gazette","A scientific journal writer"],"a":2,"why":"Malone goes to his editor, Mr McArdle."},
+{"q":"What does McArdle say about Challenger's story?","o":["It is certainly true","Most people think he is either mistaken or lying","It has already been proved","It is a joke"],"a":1,"why":"McArdle asks Malone to find out which."},
+{"q":"Why does Malone write to Challenger as a young student?","o":["Challenger hates journalists","He wants to learn science","Mrs Challenger asked him to","He lost his job"],"a":0,"why":"If he said he worked for the Gazette, the interview would probably end before it began."},
+{"q":"Who works for a scientific journal and gives Malone advice?","o":["Austin","Tarp Henry","Lord John","Summerlee"],"a":1,"why":"Tarp Henry is Malone's friend at the Savage Club."},
+{"q":"How does the chapter end?","o":["Malone leaves London","Challenger asks his first question in the study","Gladys changes her mind","Malone is arrested"],"a":1,"why":"Challenger asks if Malone is the young man who has difficulty understanding plain science."}
+],
+"essay":[
+{"q":"Explain how Gladys's idea of courage changes Malone's plans for his future.","steps":[
+{"k":"idea","h":"Start with the cause","p":["Gladys refuses Malone because she loves a man who has done something brave.","Her words stay with him: he feels disappointed but strangely excited."]},
+{"k":"reason","h":"Show the change","p":["London now seems too safe, so he wants a challenge that will give his life a clearer purpose.","He asks McArdle for a dangerous assignment."]},
+{"k":"evidence","h":"Support with details","p":["She says a brave man does not act just to impress someone else.","The result: he writes to Challenger and goes to Kensington."]},
+{"k":"conclude","h":"Close","p":["Her idea of courage turns a failed proposal into the beginning of his adventure."]}],
+"ans":"Gladys tells Malone that she loves a man who has faced danger and proved he can act when it matters. Her words stay with him and leave him disappointed but strangely excited. London suddenly seems too safe, so he asks his editor for a dangerous assignment. This leads him to Professor Challenger. In this way, her idea of courage changes his plans from a quiet life to a search for adventure."},
+{"q":"Is Gladys a positive influence on Malone at the beginning of the story? (JRE)","steps":[
+{"k":"justify","h":"Justify: state your judgment","p":["Mostly yes: she pushes him to look for a purpose."]},
+{"k":"reason","h":"Reasoning","p":["Her words make him leave his comfortable life and seek a challenge.","But she also tells him that courage should come from character, not from wanting to impress."]},
+{"k":"evidence","h":"Evidence (two details)","p":["She says she loves a man who has faced danger and traveled into the unknown.","Malone leaves her house feeling disappointed but strangely excited and asks McArdle for danger."]},
+{"k":"conclude","h":"Conclusion","p":["She is a positive influence because she inspires his growth, although his early motive is still to win her."]}],
+"ans":"Justify: Gladys is mostly a positive influence on Malone. Reasoning: her words make him dissatisfied with a safe life and push him to look for a real challenge, and she also says that true courage should not be an act to impress someone. Evidence: she tells him she loves a man who has faced danger and traveled into the unknown, and after leaving her house Malone is disappointed but strangely excited and immediately asks McArdle for a dangerous assignment."}
+]}

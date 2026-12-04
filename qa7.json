@@ -1,0 +1,17 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"How do Lord John and Malone rescue the prisoners?","qa":"كيف ينقذ اللورد جون ومالون الأسرى؟","a":"They shoot the chief and the guards, and cover the retreat with their rifles.","aa":"يطلقان النار على الزعيم والحراس ويغطيان الانسحاب ببنادقهما."},
+{"q":"Who are the Accala?","qa":"من هم الأكالا؟","a":"They are cave dwellers across Lake Gladys who have fought the ape-men for generations.","aa":"سكان كهوف عبر بحيرة جلاديس قاتلوا الرجال القرود لأجيال."}]},
+{"n":"Apply","items":[
+{"q":"How should a group choose a safe place to stay?","qa":"كيف تختار المجموعة مكانًا آمنًا للإقامة؟","a":"It should choose friends, food, and a defensible position, as Lord John does.","aa":"تختار أصدقاء وطعامًا ومكانًا يمكن الدفاع عنه كما يفعل اللورد جون."},
+{"q":"What should visitors do if asked to join a local conflict?","qa":"ماذا يفعل الزوار إذا طُلب منهم الانضمام إلى صراع محلي؟","a":"They should weigh the danger and their debt to those who helped them.","aa":"يجب أن يوازنوا بين الخطر وفضل من ساعدهم."}]},
+{"n":"Analyze","items":[
+{"q":"Why are the cave drawings important?","qa":"لماذا الرسوم في الكهوف مهمة؟","a":"They record the animals of the plateau and may reveal its history.","aa":"تسجل حيوانات الهضبة وقد تكشف تاريخها."},
+{"q":"How does the rescue show teamwork?","qa":"كيف يُظهر الإنقاذ العمل الجماعي؟","a":"Lord John shoots, Malone helps, and Challenger carries Summerlee to safety.","aa":"اللورد جون يطلق النار ومالون يساعد وتشالنجر يحمل سمرلي إلى بر الأمان."}]},
+{"n":"Evaluate","items":[
+{"q":"Was joining the battle justified?","qa":"هل كان الانضمام إلى المعركة مبررًا؟","a":"Yes, mostly, because the ape-men were already hunting them.","aa":"نعم في الغالب لأن الرجال القرود كانوا يطاردونهم فعلًا."},
+{"q":"Was leaving the old camp the safest choice?","qa":"هل كان ترك المعسكر القديم أكثر الخيارات أمانًا؟","a":"Yes, since the ape-men knew where it was.","aa":"نعم لأن الرجال القرود يعرفون مكانه."}]}
+],
+"jre":[
+{"q":"Are the explorers right to support the Accala against the ape-men?","qa":"هل المستكشفون محقون في دعم الأكالا ضد الرجال القرود؟","j":"Yes, mostly.","ja":"نعم في الغالب.","r":"The Accala gave them shelter, and the ape-men were a danger to everyone.","ra":"الأكالا أعطوهم مأوى، والرجال القرود خطر على الجميع.","e":"Prisoners are forced over a cliff, and the Accala welcome the explorers.","ea":"يُجبر الأسرى على السقوط من الجرف ويرحب الأكالا بالمستكشفين."}
+]}

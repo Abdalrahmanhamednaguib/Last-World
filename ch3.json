@@ -1,0 +1,59 @@
+{
+"id":3,"title":"The Expedition Is Chosen","pages":"16–22",
+"scenes":[
+{"narr":"The lecture hall of the Zoological Institute is crowded. The speaker mentions stories of prehistoric creatures surviving in remote regions. Part of the audience laughs."},
+{"who":"Challenger","line":"There is nothing amusing about evidence."},
+{"who":"Summerlee","line":"If Professor Challenger has really found living prehistoric animals, let him tell us where they are and provide proof that can be tested."},
+{"who":"Challenger","line":"Would you be willing to test it yourself?"},
+{"who":"Summerlee","line":"Yes."},
+{"who":"Malone","line":"Edward Malone, Daily Gazette. I volunteer."},
+{"who":"Lord John","line":"Lord John Roxton. I know the Amazon country and have traveled there before."},
+{"narr":"In Lord John's rooms, full of maps, books, equipment, and trophies."},
+{"who":"Malone","line":"I can learn what I do not know."},
+{"who":"Lord John","line":"Good answer. South America is not a place for a man who thinks he already knows everything."},
+{"narr":"Before leaving England, Malone visits Gladys."},
+{"who":"Gladys","line":"Then you have found your chance."},
+{"who":"Malone","line":"I hope I can make good use of it."},
+{"narr":"Manaos, noon on 15 July. Lord John cuts open the envelope. Inside is a blank sheet of paper."},
+{"who":"Summerlee","line":"This is ridiculous."},
+{"who":"Challenger","line":"On the contrary, Professor Summerlee. It is perfectly sensible."},
+{"who":"Summerlee","line":"You mean I must spend the whole journey with you?"},
+{"who":"Challenger","line":"The scientific value of my company will more than compensate for any personal discomfort."}
+],
+"timeline":[
+{"t":"The lecture","e":"Challenger stands when the audience laughs. Summerlee challenges him to give proof that can be tested."},
+{"t":"The challenge","e":"Challenger says Summerlee must not travel alone and asks who volunteers. Malone and Lord John Roxton stand."},
+{"t":"The committee","e":"Challenger proposes Summerlee, Roxton, and Malone as the investigating party. The motion is accepted."},
+{"t":"Lord John's rooms","e":"Lord John tells Malone about Pedro Lopez and the rubber-trading group, which made him loyal friends and dangerous enemies."},
+{"t":"Preparations","e":"Malone visits Gladys. They sail to Brazil and hire men at Para, including Zambo, Gomez and Manuel."},
+{"t":"Manaos, 15 July","e":"The sealed envelope is opened at noon. The paper is blank and Challenger appears in person."},
+{"t":"The team is complete","e":"Challenger spreads out a map without the final destination. They leave the next day."}
+],
+"highlights":[
+{"q":"There is nothing amusing about evidence.","why":"Challenger's reaction to the laughter."},
+{"q":"I can learn what I do not know.","why":"Malone's honest answer pleases Lord John."},
+{"q":"A brave act done only to win approval was not true courage.","why":"Malone remembers Gladys's words and changes what he says to her."},
+{"q":"No written directions, he explained, could be as reliable as his own memory.","why":"Why Challenger sent a blank sheet."}
+],
+"mcq":[
+{"q":"Why does Summerlee agree to test Challenger's claims?","o":["He is paid to do it","Challenger offers to give a committee enough information to reach the place","He believes Challenger completely","Malone persuades him"],"a":1,"why":"Summerlee says yes when Challenger asks if he is willing to test it himself."},
+{"q":"Who is Lord John Roxton?","o":["A newspaper editor","An explorer, sportsman, and hunter","Challenger's servant","A student"],"a":1,"why":"Everyone recognized his name."},
+{"q":"Who is Zambo?","o":["A huge, cheerful man who is strong, loyal, and practical","The man who destroys the bridge","A scientist","Lord John's brother"],"a":0,"why":"Zambo is the most important man hired at Para."},
+{"q":"What is inside Challenger's sealed envelope?","o":["A map","A blank sheet of paper","Money","A letter from Gladys"],"a":1,"why":"Challenger then walks in and says he will guide them himself."},
+{"q":"Why does Challenger hide his plan to join the expedition?","o":["He wants to avoid arguments, reporters, and curious travelers","He is afraid of Summerlee","He is ill","Lord John told him to"],"a":0,"why":"He did not want people following him."},
+{"q":"What does Malone remember when he speaks to Gladys before leaving?","o":["That she is angry with him","Her earlier words that an act done only to win approval is not true courage","That she loves him","That she has married"],"a":1,"why":"So he simply says he hopes he can make good use of the chance."}
+],
+"essay":[
+{"q":"Analyze the contrast between Challenger and Summerlee. How might their different personalities affect the expedition?","steps":[
+{"k":"idea","h":"Describe each man","p":["Challenger: proud, certain, difficult.","Summerlee: thin, elderly, sharp-voiced, openly doubtful."]},
+{"k":"reason","h":"Effects on the expedition","p":["Negative: arguments and tension.","Positive: Summerlee's doubt makes the investigation honest."]},
+{"k":"evidence","h":"Details","p":["Summerlee asks for proof that can be tested.","He is skeptical but willing to risk a long journey to discover the truth."]},
+{"k":"conclude","h":"Close","p":["They may quarrel, but their difference helps test the claim properly."]}],
+"ans":"Challenger is proud and certain of his claims, while Summerlee is sharp and openly doubtful. This may cause constant arguments during the journey. However, Summerlee is honest and is willing to risk a long journey to discover the truth, so his doubt makes the investigation more serious. Their contrast creates conflict but also helps the expedition test Challenger's claim properly."},
+{"q":"Was forming a team with such different personalities a wise decision? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Yes, it was wise."]},
+{"k":"reason","h":"Reasoning","p":["Different personalities bring different strengths.","Their differences could cause arguments, but the team has Lord John to keep them calm."]},
+{"k":"evidence","h":"Evidence (two members)","p":["Lord John knows the rivers, the language of many local traders and guides, and the kind of men they may need.","Summerlee is skeptical but determined to investigate properly."]},
+{"k":"conclude","h":"Conclusion","p":["A balanced team of leader, skeptic, guide, and reporter is better than a team that always agrees."]}],
+"ans":"Justify: forming a team of different personalities was a wise decision. Reasoning: each man brings a different strength and their disagreements can help them test the truth, although they may also cause arguments. Evidence: Lord John knows the rivers, the language used by many local traders and guides, and the kind of men they may need. Summerlee is openly doubtful, but he is determined to investigate properly."}
+]}

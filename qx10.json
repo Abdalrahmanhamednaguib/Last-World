@@ -1,0 +1,30 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"What does the sceptic at the meeting demand?","qa":"ماذا يطلب المتشكك في الاجتماع؟","a":"He asks for the animal itself, because photographs can be altered and specimens could come from elsewhere.","aa":"يطلب الحيوان نفسه لأن الصور يمكن تعديلها والعينات قد تأتي من أماكن أخرى."},
+{"q":"What does Malone learn about Gladys?","qa":"ماذا يعرف مالون عن جلاديس؟","a":"She has married William Potts, and her letter to him never arrived.","aa":"لقد تزوجت ويليام بوتس وخطابها إليه لم يصل."},
+{"q":"How will the profit from the diamonds be shared?","qa":"كيف سيتم تقسيم ربح الألماس؟","a":"In four equal shares among the explorers.","aa":"في أربع حصص متساوية بين المستكشفين."}]},
+{"n":"Apply","items":[
+{"q":"How can you respond when people doubt something you know is true?","qa":"كيف تستجيب عندما يشك الناس في شيء تعرف أنه صحيح؟","a":"I would give the evidence they ask for, as Challenger does with the living pterodactyl.","aa":"سأقدم الدليل الذي يطلبونه كما يفعل تشالنجر بالتيروداكتيل الحي."}]},
+{"n":"Analyze","items":[
+{"q":"How does Malone's reaction to Gladys's marriage show his growth?","qa":"كيف يُظهر رد فعل مالون على زواج جلاديس نموه؟","a":"His disappointment becomes less painful, and he understands that his life no longer needs her approval to have value.","aa":"يصبح إحباطه أقل ألمًا ويفهم أن حياته لم تعد بحاجة إلى موافقتها لتكون ذات قيمة."},
+{"q":"What does the diamonds reveal about Lord John?","qa":"ماذا يكشف الألماس عن اللورد جون؟","a":"He kept going back to the swamp for a reason he did not share, which shows he is clever and secretive.","aa":"ظل يعود إلى المستنقع لسبب لم يشاركه مما يُظهر أنه ذكي وكتوم."}]},
+{"n":"Evaluate","items":[
+{"q":"Was the way Challenger proved his claim effective?","qa":"هل كانت الطريقة التي أثبت بها تشالنجر ادعاءه فعالة؟","a":"Yes, because nobody could argue with a living pterodactyl, though it was risky for the audience.","aa":"نعم لأن أحدًا لا يستطيع الجدال مع تيروداكتيل حي رغم خطورته على الحضور."}]}
+],
+"jre":[
+{"q":"Is the ending of the novel satisfying?","qa":"هل نهاية الرواية مُرضية؟","j":"Yes.","ja":"نعم.","r":"It closes the main questions and leaves a hint of another adventure.","ra":"تغلق الأسئلة الرئيسية وتترك تلميحًا لمغامرة أخرى.","e":"The pterodactyl proves Challenger right, and Malone chooses to go with Lord John again.","ea":"يثبت التيروداكتيل أن تشالنجر محق ويختار مالون الذهاب مع اللورد جون مرة أخرى."}
+],
+"sum":[
+{"q":"Explain why the living pterodactyl convinces the audience.","qa":"اشرح لماذا يقنع التيروداكتيل الحي الجمهور.","a":"The sceptic asked for the animal itself, so photographs, drawings and bones can no longer be questioned.","aa":"طلب المتشكك الحيوان نفسه فلا يمكن بعد الآن التشكيك في الصور والرسوم والعظام."},
+{"q":"Analyze how Summerlee's role changes at the meeting.","qa":"حلّل كيف يتغير دور سمرلي في الاجتماع.","a":"He is no longer the skeptic but a witness who reports what he saw.","aa":"لم يعد متشككًا بل شاهدًا يروي ما رآه."},
+{"q":"Explain what Malone learns about Gladys when he visits her house.","qa":"اشرح ماذا يعرف مالون عن جلاديس عندما يزور بيتها.","a":"She is married to William Potts, and she says she learned that she wanted a quieter life.","aa":"هي متزوجة من ويليام بوتس وتقول إنها عرفت أنها تريد حياة أهدأ."},
+{"q":"Analyze how Malone reacts to Gladys's marriage over the following week.","qa":"حلّل كيف يتفاعل مالون مع زواج جلاديس خلال الأسبوع التالي.","a":"His disappointment slowly becomes less painful, and he sees that his life has value without her approval.","aa":"يصبح إحباطه تدريجيًا أقل ألمًا ويرى أن لحياته قيمة دون موافقتها."},
+{"q":"Explain how Lord John discovers the diamonds.","qa":"اشرح كيف يكتشف اللورد جون الألماس.","a":"He recognizes the blue volcanic clay of the swamp from a diamond mine, which is why he kept going back.","aa":"يتعرف على الطين البركاني الأزرق للمستنقع من منجم ألماس وهذا سبب عودته المتكررة."},
+{"q":"Analyze what each explorer plans to do after returning.","qa":"حلّل ماذا ينوي كل مستكشف أن يفعل بعد العودة.","a":"Challenger plans a private museum, Summerlee retires from teaching, Lord John plans another expedition, and Malone chooses to join him.","aa":"يخطط تشالنجر لمتحف خاص ويتقاعد سمرلي من التدريس ويخطط اللورد جون لبعثة أخرى ويختار مالون الانضمام إليه."},
+{"q":"Evaluate how the final lesson about courage connects to the beginning of the novel.","qa":"قيّم كيف يرتبط الدرس الأخير عن الشجاعة ببداية الرواية.","a":"Gladys said courage is part of character, and Malone ends by understanding it is a choice made again and again.","aa":"قالت جلاديس إن الشجاعة جزء من الشخصية وينتهي مالون بفهم أنها قرار يُتخذ مرة بعد أخرى."},
+{"q":"Evaluate whether Malone's decision to join another expedition is wise.","qa":"قيّم هل قرار مالون بالانضمام إلى بعثة أخرى حكيم.","a":"It is reasonable because he has proved himself and chooses it freely, though it is again dangerous.","aa":"معقول لأنه أثبت نفسه ويختاره بحرية رغم أنه خطر مرة أخرى."}
+],
+"sumjre":[
+{"q":"By the end of the novel, is Malone a hero according to the lesson he has learned about courage?","qa":"هل مالون بطل في نهاية الرواية وفق ما تعلمه عن الشجاعة؟","j":"Yes.","ja":"نعم.","r":"The story values courage chosen for others, not courage to look heroic.","ra":"تقدّر القصة الشجاعة المختارة من أجل الآخرين لا الشجاعة لمجرد الظهور كبطل.","e":"He returns for his friends in chapter 6 and chooses a new expedition in chapter 10.","ea":"يعود من أجل أصدقائه في الفصل 6 ويختار بعثة جديدة في الفصل 10."},
+{"q":"Does the ending bring the expedition to a fair conclusion for all the characters?","qa":"هل تقدم النهاية خاتمة عادلة للبعثة لكل الشخصيات؟","j":"Mostly.","ja":"في الغالب.","r":"Most get what they hoped for, but Malone does not get Gladys.","ra":"معظمهم ينال ما أمل به لكن مالون لا ينال جلاديس.","e":"Challenger is proven right and the diamonds are shared, while Gladys is married.","ea":"يثبت أن تشالنجر محق ويُقسم الألماس بينما جلاديس متزوجة."}
+]}

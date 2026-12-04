@@ -1,0 +1,59 @@
+{
+"id":5,"title":"Trapped in the Lost World","pages":"30–36",
+"scenes":[
+{"narr":"The explorers build a rough shelter near a stream. Lord John gives it a name."},
+{"who":"Lord John","line":"Fort Challenger."},
+{"narr":"One morning they enter a broad glade and see enormous animals feeding among the trees."},
+{"who":"Challenger","line":"Iguanodons."},
+{"who":"Summerlee","line":"You were right."},
+{"who":"Challenger","line":"Of course I was right."},
+{"narr":"Later, one of the great plant-eaters has been torn apart."},
+{"who":"Summerlee","line":"A large carnivorous dinosaur."},
+{"who":"Challenger","line":"Possibly an allosaurus."},
+{"who":"Lord John","line":"Call it what you like. I prefer not to meet it at close range."},
+{"narr":"In a rocky hollow, hundreds of pterodactyls. One creature sees the explorers and cries out."},
+{"who":"Lord John","line":"Run!"},
+{"who":"Summerlee","line":"Remarkable."},
+{"who":"Lord John","line":"Remarkable? They nearly killed us."},
+{"narr":"Back at the camp, supplies are crushed and scattered."},
+{"who":"Malone","line":"There may be people here."},
+{"who":"Challenger","line":"Or something close to people."},
+{"who":"Summerlee","line":"Let us not create a theory before we have evidence."}
+],
+"timeline":[
+{"t":"Fort Challenger","e":"They follow a stream, find water, and build a shelter surrounded by thorny branches."},
+{"t":"The glade","e":"Iguanodons: adults and young ones. Summerlee's face changes from doubt to amazement."},
+{"t":"The kill","e":"One plant-eater is torn apart. Claw and tooth marks show that a far more dangerous animal lives nearby."},
+{"t":"The swamp","e":"Hundreds of pterodactyls attack. Malone is stabbed in the neck, Summerlee is cut, and Lord John fires his rifle."},
+{"t":"The camp","e":"Food tins are crushed and an ammunition box is broken, with no clear footprints. They keep two fires burning."},
+{"t":"Being watched","e":"A shadow in a tree, a clicking call, vanishing food, and a footprint that looks disturbingly human."},
+{"t":"The tree","e":"From a high tree Malone sees a broad lake and a thin line of smoke near some caves."}
+],
+"highlights":[
+{"q":"We did not have to wait long for proof that Challenger had been right.","why":"The first proof arrives."},
+{"q":"The scientists collected every fact they could, even when the facts had teeth.","why":"Curiosity and danger together."},
+{"q":"They no longer argued about whether the lost world existed; they argued about how to classify everything inside it.","why":"The change in Summerlee's role."},
+{"q":"Someone - or something - was living there too.","why":"Ends the chapter on a new mystery."}
+],
+"mcq":[
+{"q":"What does Lord John name the camp?","o":["Fort Challenger","Maple White Land","Fort Roxton","Camp Gladys"],"a":0,"why":"Challenger pretends to dislike the joke but does not suggest a different name."},
+{"q":"What animals do the explorers first see in the glade?","o":["Pterodactyls","Iguanodons","Stegosaurs","Plesiosaurs"],"a":1,"why":"They stood on powerful back legs and pulled down branches."},
+{"q":"What happens at the pterodactyl swamp?","o":["Nothing","The creatures attack and the explorers escape under thicker branches","The explorers capture one","They find the way down"],"a":1,"why":"Lord John fires his rifle and the attack weakens."},
+{"q":"How does Summerlee react after the attack?","o":["He says Remarkable","He wants to leave","He is angry with Malone","He does not speak"],"a":0,"why":"He says that being dangerous does not make them less remarkable."},
+{"q":"What does Malone see from the high tree?","o":["The way home","A lake and smoke near some caves","Zambo","A ship"],"a":1,"why":"Smoke meant fire, and fire usually meant people."},
+{"q":"What do Challenger and Summerlee argue about now?","o":["Whether the lost world exists","How to classify everything inside it","Who should lead","The compass"],"a":1,"why":"Summerlee is now convinced that prehistoric life survived."}
+],
+"essay":[
+{"q":"How does the chapter present the lost world as both wonderful and dangerous?","steps":[
+{"k":"idea","h":"Two sides","p":["Wonder: strange plants, colorful insects, iguanodons.","Danger: allosaurus, pterodactyl attack, an unknown intruder."]},
+{"k":"evidence","h":"Details","p":["The explorers watch iguanodons in amazement.","Then a plant-eater is torn apart and pterodactyls nearly kill them."]},
+{"k":"reason","h":"Effect","p":["The reader feels excitement and fear at the same time."]},
+{"k":"conclude","h":"Close","p":["The plateau proves Challenger right, but it is a place where one must survive."]}],
+"ans":"The chapter shows the plateau as full of wonders: older plants, brilliant insects, and iguanodons that make even Summerlee forget to argue. At the same time it is dangerous. One plant-eater is torn apart, the pterodactyls attack the explorers, and something enters their camp. In this way the lost world is both a scientific treasure and a place of constant threat."},
+{"q":"Is scientific curiosity shown as a strength or a danger in this chapter? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Both, but it leads the explorers into danger."]},
+{"k":"reason","h":"Reasoning","p":["Curiosity brings discoveries and proof.","It also makes the scientists forget safety."]},
+{"k":"evidence","h":"Evidence","p":["At the swamp the professors whisper about wings, teeth and nesting behavior while Lord John and Malone watch the beaks.","They are attacked, yet Summerlee still says Remarkable."]},
+{"k":"conclude","h":"Conclusion","p":["Curiosity is a strength when balanced by Lord John's practical caution."]}],
+"ans":"Justify: curiosity is shown as both a strength and a danger. Reasoning: it gives the explorers their discoveries, but it also makes the scientists forget the risk. Evidence: at the swamp Challenger and Summerlee whisper excitedly about wings, teeth, nesting behavior and species, while Lord John and Malone are more interested in the sharp beaks and watchful eyes. The attack follows, and Summerlee still calls it remarkable."}
+]}

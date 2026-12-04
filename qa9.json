@@ -1,0 +1,17 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"Why does Challenger's first balloon test fail?","qa":"لماذا يفشل اختبار البالون الأول لتشالنجر؟","a":"It lifts far too strongly, pulls Challenger off his feet, and the rope snaps.","aa":"يرتفع بقوة زائدة ويرفع تشالنجر عن قدميه ثم ينقطع الحبل."},
+{"q":"How does Maretas help the explorers?","qa":"كيف يساعد ماريتاس المستكشفين؟","a":"He secretly shows Malone a hidden opening that leads to a second exit.","aa":"يُري مالون سرًا فتحة مخفية تقود إلى مخرج ثانٍ."}]},
+{"n":"Apply","items":[
+{"q":"What should you do when a clever plan keeps failing?","qa":"ماذا تفعل عندما تفشل خطة ذكية مرارًا؟","a":"Look for another solution and accept help from people who know the place.","aa":"ابحث عن حل آخر واقبل المساعدة من أناس يعرفون المكان."},
+{"q":"How should a group leave quietly if it cannot trust everyone?","qa":"كيف تغادر مجموعة بهدوء إذا لم تثق بالجميع؟","a":"Take only essentials and move at night, as the explorers do.","aa":"تأخذ الأساسيات فقط وتتحرك ليلًا كما فعل المستكشفون."}]},
+{"n":"Analyze","items":[
+{"q":"What does the hidden passage suggest about local knowledge?","qa":"ماذا يوحي الممر المخفي عن قيمة المعرفة المحلية؟","a":"It can solve a problem that scientific planning could not.","aa":"يمكنها حل مشكلة لم يحلها التخطيط العلمي."},
+{"q":"Why does Malone look back at the plateau?","qa":"لماذا ينظر مالون إلى الخلف نحو الهضبة؟","a":"It shows how the place has changed him and how the group has learned to depend on one another.","aa":"يُظهر كيف غيّره المكان وكيف تعلّمت المجموعة الاعتماد على بعضها."}]},
+{"n":"Evaluate","items":[
+{"q":"Was leaving the Accala secretly necessary?","qa":"هل كان الرحيل سرًا عن الأكالا ضروريًا؟","a":"Probably, because they were not sure the Accala would let them go.","aa":"غالبًا نعم، لأنهم لم يكونوا متأكدين أن الأكالا سيسمحون لهم بالرحيل."},
+{"q":"Was Challenger's heavy wooden case a responsible choice?","qa":"هل كان صندوق تشالنجر الخشبي الثقيل اختيارًا مسؤولًا؟","a":"It was risky on the climb, but it carried valuable evidence.","aa":"كان خطرًا أثناء النزول لكنه حمل دليلًا ثمينًا."}]}
+],
+"jre":[
+{"q":"Is Zambo's loyalty as important as the scientists' knowledge?","qa":"هل ولاء زامبو بأهمية معرفة العلماء؟","j":"Yes, it is equally important.","ja":"نعم، بنفس الأهمية.","r":"Knowledge finds the plan, while loyalty makes help possible outside.","ra":"المعرفة تجد الخطة بينما الولاء يجعل المساعدة ممكنة في الخارج.","e":"Zambo stays below and meets the rescue party with ropes and equipment.","ea":"يبقى زامبو في الأسفل ويستقبل فريق الإنقاذ بالحبال والمعدات."}
+]}

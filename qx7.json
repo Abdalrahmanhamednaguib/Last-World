@@ -1,0 +1,30 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"What do Lord John and Malone see in the clearing?","qa":"ماذا يرى اللورد جون ومالون في المنطقة المكشوفة؟","a":"Huts built high in the trees, ape-men, and prisoners including Challenger and Summerlee.","aa":"أكواخًا مبنية عاليًا في الأشجار ورجال قرود وأسرى منهم تشالنجر وسمرلي."},
+{"q":"What happens to the prisoners at the cliff edge?","qa":"ماذا يحدث للأسرى عند حافة الجرف؟","a":"The ape-men force them over the edge onto sharp bamboo canes below.","aa":"يجبرهم رجال القرود على السقوط من الحافة على قصب خيزران حاد في الأسفل."},
+{"q":"What does Summerlee say after the rescue?","qa":"ماذا يقول سمرلي بعد الإنقاذ؟","a":"He says he owes Malone and Lord John a considerable debt.","aa":"يقول إنه مدين لمالون واللورد جون بدين كبير."}]},
+{"n":"Apply","items":[
+{"q":"How should a rescuer choose the moment to act?","qa":"كيف يختار المنقذ لحظة التحرك؟","a":"He should wait for a clear shot and act when the danger to the prisoners is greatest, as Lord John does.","aa":"عليه أن ينتظر فرصة واضحة ويتحرك عندما يكون الخطر على الأسرى أكبر كما يفعل اللورد جون."}]},
+{"n":"Analyze","items":[
+{"q":"How does the ape-men's chief look like Challenger?","qa":"كيف يشبه زعيم رجال القرود تشالنجر؟","a":"He has the same broad shoulders, beard and angry expression, which makes the scene both funny and frightening.","aa":"له الكتفان العريضان واللحية والتعبير الغاضب نفسها مما يجعل المشهد مضحكًا ومخيفًا."},
+{"q":"What does the Accala council show about their situation?","qa":"ماذا يُظهر مجلس الأكالا عن وضعهم؟","a":"Their young chief wants to fight, which shows that the war with the ape-men has lasted for generations.","aa":"زعيمهم الشاب يريد القتال مما يُظهر أن الحرب مع رجال القرود استمرت أجيالًا."}]},
+{"n":"Evaluate","items":[
+{"q":"Was it wise to shoot the ape-men's chief?","qa":"هل كان من الحكمة إطلاق النار على زعيم رجال القرود؟","a":"It saved the prisoners, but it also made the ape-men enemies who knew where the explorers' camp was.","aa":"أنقذ الأسرى لكنه جعل رجال القرود أعداء يعرفون مكان معسكر المستكشفين."}]}
+],
+"jre":[
+{"q":"Was the rescue of the prisoners successful?","qa":"هل كان إنقاذ الأسرى ناجحًا؟","j":"Yes.","ja":"نعم.","r":"Challenger, Summerlee and the Accala prisoners escape alive.","ra":"ينجو تشالنجر وسمرلي وأسرى الأكالا أحياء.","e":"Lord John shoots the chief and Malone covers the retreat, and then Challenger carries Summerlee to safety.","ea":"يطلق اللورد جون النار على الزعيم ويغطي مالون الانسحاب ثم يحمل تشالنجر سمرلي إلى بر الأمان."}
+],
+"sum":[
+{"q":"Explain how Lord John and Malone plan the rescue.","qa":"اشرح كيف يخطط اللورد جون ومالون للإنقاذ.","a":"They hide near the clearing and wait for a clear shot, then shoot the chief and the guards.","aa":"يختبئان قرب المنطقة المكشوفة وينتظران فرصة واضحة ثم يطلقان النار على الزعيم والحراس."},
+{"q":"Analyze why the ape-men's behavior at the cliff is so frightening.","qa":"حلّل لماذا سلوك رجال القرود عند الجرف مخيف جدًا.","a":"They treat prisoners as a ceremony, forcing them over a cliff onto sharp canes, which shows cruelty.","aa":"يعاملون الأسرى كمراسم ويجبرونهم على السقوط من الجرف على قصب حاد مما يُظهر القسوة."},
+{"q":"Explain why the rifles are so effective against the ape-men.","qa":"اشرح لماذا البنادق فعالة جدًا ضد رجال القرود.","a":"They have never faced rifles, so noise and sudden deaths spread confusion in the clearing.","aa":"لم يواجهوا بنادق من قبل، فالضجيج والموت المفاجئ ينشران الارتباك في المنطقة."},
+{"q":"Analyze who the Accala are and what the explorers learn about them.","qa":"حلّل من هم الأكالا وماذا يتعلم المستكشفون عنهم.","a":"They are cave dwellers across Lake Gladys who have fought the ape-men for generations, and they treat the explorers as friends.","aa":"هم سكان كهوف عبر بحيرة جلاديس قاتلوا رجال القرود أجيالًا ويعاملون المستكشفين كأصدقاء."},
+{"q":"Explain why Lord John decides the explorers should go with the Accala.","qa":"اشرح لماذا يقرر اللورد جون أن يذهب المستكشفون مع الأكالا.","a":"The ape-men know their old camp, while the Accala have friends, food and a defensible position.","aa":"رجال القرود يعرفون معسكرهم القديم بينما لدى الأكالا أصدقاء وطعام ومكان يمكن الدفاع عنه."},
+{"q":"Analyze the importance of the cave drawings for Challenger and Summerlee.","qa":"حلّل أهمية رسوم الكهوف لتشالنجر وسمرلي.","a":"They show the animals of the plateau and may reveal how humans first reached it.","aa":"تُظهر حيوانات الهضبة وقد تكشف كيف وصل البشر إليها أول مرة."},
+{"q":"Evaluate Summerlee's objection to joining the Accala war.","qa":"قيّم اعتراض سمرلي على الانضمام إلى حرب الأكالا.","a":"It is reasonable because they came for science, but it ignores that the ape-men would come after them anyway.","aa":"معقول لأنهم جاؤوا للعلم لكنه يتجاهل أن رجال القرود سيلاحقونهم على أي حال."},
+{"q":"Evaluate how the chapter shows loyalty between the explorers.","qa":"قيّم كيف يُظهر الفصل الولاء بين المستكشفين.","a":"Lord John and Malone risk their lives to rescue their friends, and Summerlee admits his debt.","aa":"يخاطر اللورد جون ومالون بحياتهما لإنقاذ أصدقائهما ويعترف سمرلي بدينه."}
+],
+"sumjre":[
+{"q":"Are the explorers right to support the Accala against the ape-men?","qa":"هل المستكشفون محقون في دعم الأكالا ضد رجال القرود؟","j":"Yes, mostly.","ja":"نعم في الغالب.","r":"The Accala sheltered them, and the ape-men are a danger to everyone.","ra":"الأكالا آووهم ورجال القرود خطر على الجميع.","e":"Prisoners are forced over a cliff, and the Accala welcome the explorers as honored allies.","ea":"يُجبر الأسرى على السقوط من الجرف ويرحب الأكالا بالمستكشفين كحلفاء مكرّمين."},
+{"q":"Is Lord John the most important member of the rescue?","qa":"هل اللورد جون أهم عضو في الإنقاذ؟","j":"Yes, mostly.","ja":"نعم في الغالب.","r":"He plans, shoots the chief, and leads the retreat.","ra":"يخطط ويطلق النار على الزعيم ويقود الانسحاب.","e":"His first shot hits the chief, and he tells the others to move.","ea":"تصيب رصاصته الأولى الزعيم ويطلب من الآخرين التحرك."}
+]}

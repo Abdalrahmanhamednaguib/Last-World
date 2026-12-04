@@ -1,0 +1,57 @@
+{
+"id":7,"title":"Prisoners of the Ape-Men","pages":"44–50",
+"scenes":[
+{"narr":"Lord John and Malone move slowly through the forest. Through the leaves they see a large clearing with huts built high in the trees."},
+{"who":"Lord John","line":"We wait until we have a clear shot."},
+{"narr":"The ape-men lead the prisoners to the edge of the cliff. One man is thrown. Summerlee is brought forward next."},
+{"who":"Lord John","line":"Now."},
+{"narr":"His first shot hits the chief. Malone fires at the guards. Challenger seizes Summerlee."},
+{"who":"Lord John","line":"Move!"},
+{"narr":"In the hidden shelter."},
+{"who":"Summerlee","line":"Mr Malone, I believe I owe you and Lord John a considerable debt."},
+{"who":"Lord John","line":"You can repay it by staying alive."},
+{"narr":"The rescued prisoners call themselves Accala. Their young chief wants to return to his people."},
+{"who":"Challenger","line":"We should go with them. Their caves may reveal how humans first reached the plateau."},
+{"who":"Summerlee","line":"Our first task is to escape this place."},
+{"who":"Lord John","line":"The ape-men know our old camp. We cannot stay here. The Accala have friends, food, and a defensible position. We go with them."},
+{"narr":"At the council, the young chief wants to fight."},
+{"who":"Summerlee","line":"We did not come here to join a war."},
+{"who":"Lord John","line":"No, but the ape-men will come after us anyway. And these people saved us by giving us shelter."}
+],
+"timeline":[
+{"t":"The search","e":"Lord John and Malone hide from ape-men. Near the cliff they see Zambo far below, still waiting."},
+{"t":"The clearing","e":"They find Summerlee, Challenger, and several human prisoners in the ape-men's tree settlement."},
+{"t":"The ceremony","e":"The ape-men force prisoners over the cliff onto sharp bamboo canes. Summerlee is next."},
+{"t":"The rescue","e":"Lord John shoots the chief. Malone and Lord John cover the retreat. The rifles confuse the ape-men."},
+{"t":"The Accala","e":"The rescued prisoners are Accala. They live in caves across Lake Gladys and have fought the ape-men for generations."},
+{"t":"The caves","e":"The walls show drawings of iguanodons, flying reptiles, huge fish-like animals, and many shapes the explorers had not yet seen."},
+{"t":"The council","e":"The young chief wants to fight the ape-men. The next morning hundreds of Accala gather with spears and bows."}
+],
+"highlights":[
+{"q":"The expedition had come to search for scientific truth.","why":"Their original purpose."},
+{"q":"Now we were about to take part in a battle for the lost world.","why":"The change at the end of the chapter."},
+{"q":"A natural record of the animal life.","why":"Summerlee about the cave drawings."},
+{"q":"Real courage was going back into danger because other people needed you.","why":"Malone's idea of courage from chapter 6, shown here in action."}
+],
+"mcq":[
+{"q":"How does Lord John rescue the prisoners?","o":["By bargaining","By shooting the ape chief and the guards","By setting fire to the huts","By using a balloon"],"a":1,"why":"Confusion spreads through the clearing because the ape-men have never faced rifles."},
+{"q":"Who are the Accala?","o":["A group of explorers","A group who live in caves across Lake Gladys and have fought the ape-men for generations","Gomez's men","A tribe from the river"],"a":1,"why":"The ape-men often capture Accala hunters."},
+{"q":"Why do the explorers go with the Accala?","o":["The ape-men know their old camp, and the Accala offer friends, food, and a defensible position","They are forced","The Accala have a balloon","Summerlee insists"],"a":0,"why":"Lord John ends the argument quickly."},
+{"q":"Why are the Accala cave drawings important?","o":["They show a way home","They are a natural record of the animal life of the plateau","They are a map of London","They are jokes"],"a":1,"why":"Summerlee calls them a natural record of the animal life."},
+{"q":"What does Summerlee say about the coming war?","o":["He cheers","We did not come here to join a war","He wants to command","He is silent"],"a":1,"why":"He is the main voice against joining."},
+{"q":"What does the young chief want?","o":["To return to his people and to fight","To leave the plateau","To marry Gladys","To capture Challenger"],"a":0,"why":"He points again and again toward the forest of the ape-men."}
+],
+"essay":[
+{"q":"Analyze the disagreement between Summerlee and the others about becoming involved in the Accala conflict.","steps":[
+{"k":"idea","h":"The two sides","p":["Summerlee: they came for science and to escape.","Lord John and Challenger: the war cannot be avoided."]},
+{"k":"evidence","h":"Details","p":["Summerlee: We did not come here to join a war.","Lord John says the ape-men will come after them anyway and the Accala saved them."]},
+{"k":"reason","h":"Why it matters","p":["Shows practical survival against original purpose."]},
+{"k":"conclude","h":"Close","p":["Lord John's argument is stronger because they are already being hunted."]}],
+"ans":"Summerlee says they did not come to the plateau to join a war and that their first task is to escape. Lord John answers that the ape-men will come after them anyway and that the Accala saved them by giving them shelter. Challenger adds that victory may give them safe access to the plateau. The disagreement shows the conflict between the explorers' original purpose and their need to survive."},
+{"q":"Are the explorers right to support the Accala against the ape-men? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Yes, mostly."]},
+{"k":"reason","h":"Reasoning","p":["The ape-men are already hunting them.","The Accala have protected and helped them."]},
+{"k":"evidence","h":"Evidence","p":["The prisoners at the cliff are thrown onto sharp bamboo canes.","The Accala gave shelter and welcomed them."]},
+{"k":"conclude","h":"Conclusion","p":["Supporting them is justified, though Malone still does not want more violence."]}],
+"ans":"Justify: the explorers are mostly right to support the Accala. Reasoning: the ape-men are already hunting them, and the Accala saved them by giving them shelter. Evidence: the ape-men force prisoners over the cliff onto sharp bamboo canes, and Lord John says the ape-men will come after them anyway. Even so, Malone says he did not want more violence."}
+]}

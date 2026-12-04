@@ -1,0 +1,58 @@
+{
+"id":6,"title":"Malone's Night Adventure","pages":"37–43",
+"scenes":[
+{"narr":"By the fire, Malone draws a rough map of the plateau."},
+{"who":"Lord John","line":"The man who first saw the lake should name it."},
+{"who":"Malone","line":"Lake Gladys."},
+{"who":"Challenger","line":"Lake Gladys it is."},
+{"narr":"That night, after the others are asleep, Malone takes a rifle, some food, and a small electric lamp. He leaves Fort Challenger alone."},
+{"narr":"At the lake an enormous stegosaurus steps into the open. Then he hears a deep movement behind him. Two shining eyes."},
+{"narr":"He runs and the ground vanishes. He falls into a deep pit. The creature stops at the edge and roars."},
+{"narr":"Dawn. The camp is silent. Challenger, Summerlee, and Lord John have disappeared. Lord John returns at sunset."},
+{"who":"Lord John","line":"Quickly, Malone. Take the rifles, cartridges, and some food. We cannot stay here."},
+{"who":"Malone","line":"Where are the professors?"},
+{"who":"Lord John","line":"Captured."},
+{"who":"Malone","line":"By whom?"},
+{"who":"Lord John","line":"Ape-men."},
+{"who":"Malone","line":"Can we rescue them?"},
+{"who":"Lord John","line":"We must try."},
+{"who":"Malone","line":"Lead the way."}
+],
+"timeline":[
+{"t":"The map","e":"Malone draws a map of the plateau. The lake is named Lake Gladys."},
+{"t":"The night journey","e":"Restless, he leaves Fort Challenger alone with a rifle, food, and a small electric lamp. Pride keeps him moving."},
+{"t":"At the lake","e":"He sees an enormous stegosaurus, just like Maple White's drawing."},
+{"t":"The hunter","e":"A huge meat-eater chases him. He falls into a deep pit and the creature cannot reach him."},
+{"t":"The pit","e":"Its sides are too straight to be natural and there are stakes. It was made by intelligent hands."},
+{"t":"The empty camp","e":"At dawn he finds signs of a struggle and broad footprints. The three men are missing."},
+{"t":"Lord John returns","e":"Challenger and Summerlee are captured by ape-men. Malone chooses to go back into danger."}
+],
+"highlights":[
+{"q":"I thought of Gladys and the reason I had first wanted adventure.","why":"Why he chooses the name Lake Gladys."},
+{"q":"The farther I traveled, the more foolish my decision seemed, but pride kept me moving.","why":"Pride is shown as a weakness."},
+{"q":"This was a trap made by intelligent hands.","why":"Evidence that people live on the plateau."},
+{"q":"Courage was not wandering into danger to prove something about yourself.","why":"The key change in Malone's idea of courage."}
+],
+"mcq":[
+{"q":"Why does Malone leave Fort Challenger alone?","o":["He is sent by Lord John","He wants to prove he can contribute more than notes and maps","He is looking for Zambo","He wants to go home"],"a":1,"why":"He also wants to examine the signs of human life near the far side of the lake."},
+{"q":"What does the pit prove?","o":["Dinosaurs dig holes","Humans live on the plateau","The plateau is old","There is water"],"a":1,"why":"The straight sides and sharp stakes show it was made by intelligent hands."},
+{"q":"Who captures Challenger and Summerlee?","o":["The Accala","Gomez","Ape-men","Pterodactyls"],"a":2,"why":"They dropped from the branches above the camp."},
+{"q":"What is unusual about the ape-men's chief?","o":["He is very small","He looks like Challenger","He cannot walk","He has no beard"],"a":1,"why":"Same broad shoulders, same beard, same angry expression."},
+{"q":"What does Malone learn about courage in this chapter?","o":["Courage is wandering into danger to prove something about yourself","Real courage is going back into danger because other people need you","Courage is not important","Courage is only for scientists"],"a":1,"why":"He says his solo journey now seemed childish."},
+{"q":"Who escaped capture?","o":["Lord John","Challenger","Summerlee","Zambo"],"a":0,"why":"He returned to find Malone and collect weapons."}
+],
+"essay":[
+{"q":"Evaluate Malone's decision to explore alone. Was it brave, reckless, or a mixture of both?","steps":[
+{"k":"idea","h":"State your view","p":["A mixture of both, but mostly reckless."]},
+{"k":"reason","h":"Brave side","p":["He goes into a dark forest and sees the stegosaurus and finds the pit."]},
+{"k":"reason","h":"Reckless side","p":["He goes alone at night, and pride keeps him moving even when it feels foolish."]},
+{"k":"evidence","h":"Evidence","p":["He is chased by a huge meat-eater and falls into a pit.","He later says that it seemed childish."]},
+{"k":"conclude","h":"Close","p":["The adventure brings discoveries but teaches him real courage is helping others."]}],
+"ans":"Malone's decision was a mixture of both. It was brave to enter the forest alone and it led to important discoveries such as the stegosaurus and the pit made by intelligent hands. But it was also reckless: he went alone at night, and pride kept him moving even when his decision seemed foolish. He was almost killed by a huge meat-eater and later admitted that the journey seemed childish."},
+{"q":"Does the chapter support the idea that real courage means helping others rather than proving yourself? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Yes."]},
+{"k":"reason","h":"Reasoning","p":["The first journey is for himself; the second is for his friends."]},
+{"k":"evidence","h":"Evidence from both parts","p":["First part: pride makes him leave alone at night.","Second part: when he learns that Challenger and Summerlee are captured, he says Lead the way."]},
+{"k":"conclude","h":"Conclusion","p":["The chapter clearly says real courage is helping others."]}],
+"ans":"Justify: the chapter supports this idea. Reasoning: Malone's solo journey is driven by pride and the wish to prove himself, while his return into danger with Lord John is for other people. Evidence: at first he says that pride kept him moving; afterwards, when he learns that Challenger and Summerlee have been captured, he understands that real courage is going back into danger because other people need you, and says Lead the way."}
+]}

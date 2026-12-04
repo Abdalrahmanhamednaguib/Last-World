@@ -1,0 +1,59 @@
+{
+"id":2,"title":"Professor Challenger's Secret","pages":"9–15",
+"scenes":[
+{"narr":"Challenger's study. He questions Malone about the scientific article."},
+{"who":"Challenger","line":"And what do you think of the recent evidence?"},
+{"who":"Malone","line":"Very interesting."},
+{"who":"Challenger","line":"Which evidence?"},
+{"narr":"Malone hesitates. Challenger's eyes narrow."},
+{"who":"Challenger","line":"You know nothing about this subject."},
+{"who":"Malone","line":"Very little. I am a reporter for the Daily Gazette."},
+{"who":"Challenger","line":"A journalist! In my house!"},
+{"narr":"They struggle in the hallway and roll through the front door. A policeman hurries over."},
+{"who":"Malone","line":"It was partly my fault. I will not press charges."},
+{"who":"Challenger","line":"Come back inside."},
+{"who":"Challenger","line":"You behaved better than I would expect from a reporter."},
+{"narr":"He opens Maple White's sketchbook and shows the drawing of a huge animal with plates along its back."},
+{"who":"Challenger","line":"That is the question. Maple White drew what he saw."},
+{"who":"Malone","line":"A pterodactyl?"},
+{"who":"Challenger","line":"Exactly. A flying reptile from a prehistoric age."},
+{"who":"Malone","line":"You really believe prehistoric animals are still alive on that plateau?"},
+{"who":"Challenger","line":"I do not believe. I know."}
+],
+"timeline":[
+{"t":"The questions","e":"Challenger asks technical questions. Malone cannot say which evidence he means, and admits he is a reporter."},
+{"t":"The fight","e":"Challenger attacks him and they roll out of the house onto the steps. A policeman arrives."},
+{"t":"Malone's decision","e":"Malone remembers that he used a false name and tricked Challenger, so he refuses to press charges."},
+{"t":"Back inside","e":"Challenger shows respect, makes Malone promise not to publish without permission, and opens Maple White's sketchbook."},
+{"t":"The evidence","e":"The sketchbook, one damaged photograph, and a long curved bone with dried membrane from the wing of a pterodactyl."},
+{"t":"The theory","e":"The plateau has been cut off for a very long time, so animals that disappeared elsewhere might have survived."},
+{"t":"The lecture","e":"Challenger invites Malone to a public lecture at the Zoological Institute the following evening."}
+],
+"highlights":[
+{"q":"I remembered that I had entered his house under a false name and had deliberately tricked him.","why":"Malone's honesty turns Challenger's anger into respect."},
+{"q":"One item alone might have been explained away. Together they were much harder to dismiss.","why":"Why the three pieces of evidence work together."},
+{"q":"Yet truth does not become false because fools refuse to accept it,","why":"Challenger explains why he refused to say more."},
+{"q":"I believed that he believed his story. More than that, I was beginning to believe it too.","why":"Malone moves from doubt to belief."}
+],
+"mcq":[
+{"q":"Why does Malone refuse to press charges?","o":["He is afraid of Challenger","He remembers he used a false name and tricked him","The policeman tells him not to","His eye is not hurt"],"a":1,"why":"He admits it was partly his fault."},
+{"q":"Who was Maple White?","o":["A zoologist from London","A dying American Challenger found in a remote village","Challenger's servant","A newspaper editor"],"a":1,"why":"He reached the village alone after terrible hardship and died before Challenger could question him."},
+{"q":"What does the long curved bone with dried membrane show?","o":["A giant bat","Part of the wing of a pterodactyl","A fish skeleton","A stegosaurus plate"],"a":1,"why":"Challenger compares its structure with a diagram in a zoology book."},
+{"q":"Why were Challenger's photographs damaged?","o":["Malone spilled water on them","A river accident","A fire","A policeman took them"],"a":1,"why":"Most of the photographs were damaged in a river accident."},
+{"q":"What is Challenger's theory?","o":["The plateau was cut off, so ancient animals may have survived there","Maple White invented the animals","The animals came by ship","The cliffs are man-made"],"a":0,"why":"Its high cliffs formed a natural barrier."},
+{"q":"What does Challenger promise to show the scientists later?","o":["Nothing, he stays silent","He gives Malone a ticket to a lecture the next evening","He sends Malone to Para","He sells the sketchbook"],"a":1,"why":"He tells Malone about a public lecture at the Zoological Institute."}
+],
+"essay":[
+{"q":"Explain how Maple White's sketchbook, the damaged photograph, and the wing fragment support Challenger's claim.","steps":[
+{"k":"idea","h":"Name the three pieces","p":["Sketchbook, damaged photograph, wing fragment."]},
+{"k":"reason","h":"What each shows","p":["Sketchbook: Maple White's drawing of a huge animal with plates on its back looks like a stegosaurus.","Photograph: red cliffs, a rock tower, and a large dark shape with wings on the tree.","Wing: a long curved bone with dried membrane compared with a zoology diagram."]},
+{"k":"evidence","h":"Why together","p":["One item alone might have been explained away.","Together they were much harder to dismiss."]},
+{"k":"conclude","h":"Close","p":["Different kinds of evidence point to the same conclusion."]}],
+"ans":"Maple White's sketchbook shows a drawing of an animal with plates along its back, similar to a stegosaurus. The damaged photograph shows the cliffs, the rock tower and a winged shape, and the bone with dried membrane is part of a pterodactyl wing. Each could be explained away alone, but together they were much harder to dismiss, so they support Challenger's claim."},
+{"q":"Is Malone justified in believing Challenger by the end of the chapter? (JRE)","steps":[
+{"k":"justify","h":"Justify","p":["Yes, mostly."]},
+{"k":"reason","h":"Reasoning","p":["The evidence is varied and consistent.","Challenger is certain of what he saw and his anger comes from being insulted."]},
+{"k":"evidence","h":"Evidence","p":["The sketchbook, photograph and wing fragment.","Malone says he believed that Challenger believed his story and was beginning to believe it too."]},
+{"k":"conclude","h":"Conclusion","p":["His belief is reasonable, though more proof is still needed."]}],
+"ans":"Justify: Malone is mostly justified in believing Challenger. Reasoning: several different kinds of evidence support the same story, and Challenger is completely certain of what he saw. Evidence: Maple White's drawing resembles a stegosaurus, the photograph shows a winged shape, and the wing bone matches a pterodactyl. Malone says that he believed that Challenger believed his story and was beginning to believe it too."}
+]}

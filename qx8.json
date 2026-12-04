@@ -1,0 +1,30 @@
+{"lv":[
+{"n":"Understand","items":[
+{"q":"What weapons do the Accala use in the battle?","qa":"ما الأسلحة التي يستخدمها الأكالا في المعركة؟","a":"They use arrows and spears, while the explorers use their rifles only when the fighting comes close.","aa":"يستخدمون السهام والرماح بينما يستخدم المستكشفون بنادقهم فقط عندما يقترب القتال."},
+{"q":"What do the explorers see in Lake Gladys?","qa":"ماذا يرى المستكشفون في بحيرة جلاديس؟","a":"Creatures with long necks and powerful swimming bodies that the professors call plesiosaurs.","aa":"مخلوقات بأعناق طويلة وأجسام سباحة قوية يسميها الأستاذان بليزيوصور."},
+{"q":"What happened to the old passage from the plateau?","qa":"ماذا حدث للممر القديم من الهضبة؟","a":"An earthquake blocked the upper part about a year earlier.","aa":"زلزال سد الجزء العلوي قبل نحو عام."}]},
+{"n":"Apply","items":[
+{"q":"What should explorers do when they discover valuable information?","qa":"ماذا يفعل المستكشفون عندما يكتشفون معلومات قيمة؟","a":"They should record it carefully and protect it, because it is lost if they do not return.","aa":"يجب أن يسجلوها بعناية ويحموها لأنها تضيع إن لم يعودوا."}]},
+{"n":"Analyze","items":[
+{"q":"How does Malone's reaction to the victory differ from Challenger's?","qa":"كيف يختلف رد فعل مالون على النصر عن رد فعل تشالنجر؟","a":"Malone finds little joy in it, while Challenger sees a turning point in history.","aa":"مالون لا يجد فرحًا يُذكر بينما يراها تشالنجر نقطة تحول في التاريخ."},
+{"q":"Why does the closing line of the chapter, about the cliff as the last enemy, matter?","qa":"لماذا يهم السطر الختامي للفصل عن الجرف كآخر عدو؟","a":"It reminds the reader that after dinosaurs, betrayal and battle, the explorers still need to escape.","aa":"يذكر القارئ بأنه بعد الديناصورات والخيانة والمعركة ما زال على المستكشفين أن يهربوا."}]},
+{"n":"Evaluate","items":[
+{"q":"Was it fair for the Accala to refuse help for the escape?","qa":"هل كان من العدل أن يرفض الأكالا المساعدة في الهروب؟","a":"It is understandable because they want protection, but unfair because the explorers have the right to go home.","aa":"مفهوم لأنهم يريدون الحماية لكنه ظلم لأن للمستكشفين الحق في العودة إلى ديارهم."}]}
+],
+"jre":[
+{"q":"Is the explorers' victory over the ape-men a complete success?","qa":"هل انتصار المستكشفين على رجال القرود نجاح كامل؟","j":"No.","ja":"لا.","r":"It ends the power of the ape-men, but it traps the explorers in a new problem.","ra":"ينهي قوة رجال القرود لكنه يوقع المستكشفين في مشكلة جديدة.","e":"The Accala now want them as protectors and refuse ropes and timber for an escape bridge.","ea":"يريدهم الأكالا الآن حماة لهم ويرفضون الحبال والخشب لجسر الهروب."}
+],
+"sum":[
+{"q":"Explain how the battle ends and what it changes for the Accala.","qa":"اشرح كيف تنتهي المعركة وماذا تغيّر للأكالا.","a":"The ape-men's power is broken after a short and fierce fight, which ends a conflict of generations.","aa":"تنكسر قوة رجال القرود بعد قتال قصير وشرس مما ينهي صراع أجيال."},
+{"q":"Analyze why the explorers are treated as honored allies after the battle.","qa":"حلّل لماذا يُعامل المستكشفون كحلفاء مكرّمين بعد المعركة.","a":"The Accala believe that the rifles brought victory, so they want to keep the explorers.","aa":"يعتقد الأكالا أن البنادق جلبت النصر فيريدون إبقاء المستكشفين."},
+{"q":"Explain why Lord John chooses to camp apart from the Accala caves.","qa":"اشرح لماذا يختار اللورد جون التخييم بعيدًا عن كهوف الأكالا.","a":"He does not want to depend fully on people whose language they cannot understand.","aa":"لا يريد الاعتماد كليًا على أناس لا يفهمون لغتهم."},
+{"q":"Analyze the discoveries the scientists make after the battle.","qa":"حلّل الاكتشافات التي يحققها العلماء بعد المعركة.","a":"They see plesiosaur-like creatures, iguanodons herded like cattle, a Phorusrhacos skull and a toxodon.","aa":"يرون مخلوقات تشبه البليزيوصور وإجوانودون يُساق كالماشية وجمجمة فوروسراكوس وتوكسودون."},
+{"q":"Explain what the Accala show about the old passage.","qa":"اشرح ماذا يُظهر الأكالا عن الممر القديم.","a":"They show with signs and drawings that a passage once connected the cliffs with the land below.","aa":"يُظهرون بالإشارات والرسوم أن ممرًا كان يربط الجروف بالأرض في الأسفل."},
+{"q":"Analyze why the explorers' evidence makes escape more urgent.","qa":"حلّل لماذا تجعل أدلة المستكشفين الهروب أكثر إلحاحًا.","a":"If they die on the plateau, most of that knowledge would disappear with them.","aa":"إذا ماتوا على الهضبة فستضيع معظم تلك المعرفة معهم."},
+{"q":"Evaluate Challenger's request to be left alone for several days.","qa":"قيّم طلب تشالنجر أن يُترك وحده عدة أيام.","a":"It is risky because nobody knows his plan, and Summerlee says such a sentence has never led to anything peaceful.","aa":"فيه مخاطرة لأن أحدًا لا يعرف خطته ويقول سمرلي إن هذه الجملة لم تؤد يومًا إلى شيء هادئ."},
+{"q":"Evaluate Lord John's secret trips to the pterodactyl swamp.","qa":"قيّم رحلات اللورد جون السرية إلى مستنقع التيروداكتيل.","a":"They are dangerous, but they show he has a purpose that he will not explain yet.","aa":"خطرة لكنها تُظهر أن لديه هدفًا لا يريد شرحه بعد."}
+],
+"sumjre":[
+{"q":"Are the Accala justified in wanting the explorers to remain on the plateau?","qa":"هل الأكالا محقون في رغبتهم في بقاء المستكشفين على الهضبة؟","j":"Partly.","ja":"جزئيًا.","r":"They want protection, but the explorers have the right to return home.","ra":"يريدون الحماية لكن للمستكشفين الحق في العودة إلى ديارهم.","e":"They refuse ropes and timber, though Maretas shows sympathy.","ea":"يرفضون الحبال والخشب رغم أن ماريتاس يبدي تعاطفًا."},
+{"q":"Does the explorers' scientific success make their situation better or worse?","qa":"هل يجعل نجاح المستكشفين العلمي وضعهم أفضل أم أسوأ؟","j":"Both.","ja":"الاثنان.","r":"Discoveries are valuable, but they make escape more urgent.","ra":"الاكتشافات قيّمة لكنها تجعل الهروب أكثر إلحاحًا.","e":"They find plesiosaurs and a toxodon, but they are blocked by the Accala and the cliff.","ea":"يجدون بليزيوصورات وتوكسودون لكن يعترضهم الأكالا والجرف."}
+]}
